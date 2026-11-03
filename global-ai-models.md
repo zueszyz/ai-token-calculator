@@ -1,6 +1,6 @@
-# 全球 AI 大模型数据文档（2026.10 更新，扩展版）
+# 全球 AI 大模型数据文档（2026.11 更新，扩展版）
 
-> 本文档包含截至 2026 年 10 月初的全球主流 AI 大模型的详细信息，包括编码方案、上下文窗口、输入/输出定价等，用于 `token-calculator.html` 的数据更新。本次扩展版补全：OpenAI 实时语音/图像/视频/Codex/Cyber 系列、Claude Opus 4.5、Gemini 3 Flash Preview/Veo 3.1/Embedding、Grok 4.20 Multi-Agent/Code Fast 1/Grok 3、DeepSeek V3.2-Speciale、Amazon Nova Micro/Act/Sonic 系列、腾讯 Hy4/a13b/HY 2.0 Think 全线、ERNIE X1 Turbo/5.0、智谱 GLM-OCR/4.6V、字节 Seed-2-1-Pro 1M 版、Mistral Large 3/Medium 3.5/Small 4/Codestral、Meta Llama 4 Maverick/Scout、快手 Kling-V3 系列、Runway Gen-4 等。**2026-10 增补**：GPT-6 Sol/6.1 Sol/Luna、Claude Opus 5/5.5、Sonnet 5.5、Gemini 3.6 Flash/3.5 Flash-Lite、Grok 4.7/4.1 Fast、Muse Glimmer 30B、Qwen3.8-2.4T-A95B/Flash/Omni、混元 Hy3、GLM-5/5.3-FlashX、MiniMax-M2.5/H3、Step-5-Preview/3.5-Flash、星火 X2.5、天工 SkyClaw、SenseNova U1 系列、MiniCPM5、Baichuan-M4 等。
+> 本文档包含截至 2026 年 11 月初的全球主流 AI 大模型的详细信息，包括编码方案、上下文窗口、输入/输出定价等，用于 `token-calculator.html` 的数据更新。本次扩展版补全：OpenAI 实时语音/图像/视频/Codex/Cyber 系列、Claude Opus 4.5、Gemini 3 Flash Preview/Veo 3.1/Embedding、Grok 4.20 Multi-Agent/Code Fast 1/Grok 3、DeepSeek V3.2-Speciale、Amazon Nova Micro/Act/Sonic 系列、腾讯 Hy4/a13b/HY 2.0 Think 全线、ERNIE X1 Turbo/5.0、智谱 GLM-OCR/4.6V、字节 Seed-2-1-Pro 1M 版、Mistral Large 3/Medium 3.5/Small 4/Codestral、Meta Llama 4 Maverick/Scout、快手 Kling-V3 系列、Runway Gen-4 等。**2026-10 增补**：GPT-6 Sol/6.1 Sol/Luna、Claude Opus 5/5.5、Sonnet 5.5、Gemini 3.6 Flash/3.5 Flash-Lite、Grok 4.7/4.1 Fast、Muse Glimmer 30B、Qwen3.8-2.4T-A95B/Flash/Omni、混元 Hy3、GLM-5/5.3-FlashX、MiniMax-M2.5/H3、Step-5-Preview/3.5-Flash、星火 X2.5、天工 SkyClaw、SenseNova U1 系列、MiniCPM5、Baichuan-M4 等。**2026-11 增补**（2026-11-03 联网采集）：GPT-6.1 Terra、Claude Haiku 5.5、Gemini 4 Argon/Carbon、Mistral Large 4、Muse Spark Open、Kimi K3.1 Pro、MiniMax M3.1 Flash、星火 X2.6、DeepSeek-V4.1-Flash-1017、小米 MiMo-V2.6-Pro-UltraSpeed、蚂蚁 Ling-3.1-Flash 等。
 
 ---
 
@@ -205,6 +205,21 @@
 **配套多模态模型价格**（同批定价页）：
 - **GPT-Image-2.5 Sunburst / Flare**：图片输入 $8.00、缓存 $2.00、输出 $30.00；文字输入 $5.00、缓存 $1.25（每百万 Token）
 - **GPT-Live-1**（实时语音）：$0.05/分钟（$0.00083/秒）
+
+### 2026-11 增补：GPT-6.1 Terra（2026-10-26 发布）
+
+| 参数 | 值 |
+|-----|---|
+| API 模型 ID | `gpt-6.1-terra` |
+| 发布时间 | 2026-10-26 |
+| 上下文窗口 | 1.05M |
+| 最大输出 | 128K |
+| 编码方案 | `o200k_base` |
+| 输入价格 | $1.00/百万 Token |
+| 缓存输入价格 | $0.05/百万 Token |
+| 输出价格 | $5.00/百万 Token |
+
+**要点**：GPT-6.1 世代中档均衡型，主打快速 computer-use，价格比 GPT-5.6 Terra / GPT-6.1 Sol 低 50%；文本 + 图像输入；已上架 AWS Bedrock。
 
 ### OpenAI 其他活跃模型（2026 年在售）
 
@@ -511,15 +526,16 @@ Claude Sonnet 5 是 Anthropic 中端主力模型的最新一代，首次在 Sonn
 
 ---
 
-### 2026-10 增补：Opus 5 / Opus 5.5 / Sonnet 5.5
+### 2026-10/11 增补：Opus 5 / Opus 5.5 / Sonnet 5.5 / Haiku 5.5
 
 | 模型 | 发布 | 上下文 | 输入价格 | 输出价格 | 缓存读 | 说明 |
 |------|------|-------|---------|---------|--------|------|
 | Claude Opus 5 | 2026-07-24 | 1M | $5.00 | $25.00 | $0.50 | 自适应思考默认开启，1M 无阶梯加价 |
 | Claude Opus 5.5 | 2026-09-22 | 1M | $4.00 | $20.00 | $0.20 | Fable 5.1 级性能、成本省 40% |
 | Claude Sonnet 5.5 | 2026-09-28 | 1M | $2.00 | $10.00 | — | 比 Sonnet 5 快 30%、单任务省 30% |
+| Claude Haiku 5.5 | 2026-10-07 | 1M | $0.10（≤100K）/ $0.50（>100K） | $0.50（≤100K）/ $2.50（>100K） | 写入 $0.125（5m） | 1M 上下文 + 自适应思考（effort 参数），最大输出 128K |
 
-> 注：Anthropic 官方确认 Claude 4.7 起启用新分词器（同文本 token 数约多 30%）；Haiku 5.5 已预告但截至 2026-10-03 未发布。
+> 注：Anthropic 官方确认 Claude 4.7 起启用新分词器（同文本 token 数约多 30%）；Haiku 5.5 已于 2026-10-07 正式发布（API/Bedrock 均可用）。
 
 ## 5. Google Gemini 模型详细数据
 
@@ -527,6 +543,8 @@ Claude Sonnet 5 是 Anthropic 中端主力模型的最新一代，首次在 Sonn
 
 | 模型 | 发布日期 | 输入价格 | 输出价格 | 上下文 | 特点 |
 |-----|---------|---------|---------|-------|------|
+| **Gemini 4 Argon** | 2026-10-15 GA | $2.00（介绍价） | $10.00（介绍价） | 1M（输入+思考+输出共享） | Gemini 4 首发旗舰，Arena Text 第一；缓存 95% 折扣（介绍期 $0.10/标准 $0.20）；12-01 起 $4/$20 |
+| **Gemini 4 Carbon** | 2026-10-29 发布 | 未开放 API | 未开放 API | 未公布 | AA Intelligence Index v5 得分 59 居首；agentic 编码与网络安全定位；暂仅限 Fairwind 网络防御者使用 |
 | **Gemini 3.8 Flash** | 2026-09 | $0.75（促销） | $3.75（促销） | 1M | 最新轻量多模态，缓存 $0.075/$0.15 |
 | **Gemini 3.7 Flash** | 2026-08 | $0.75（促销） | $3.75（促销） | 1M | 同促销价 |
 | **Gemini 3.6 Flash** | 2026-07 | $0.75（促销） | $3.75（促销） | 1M | 同促销价 |
@@ -542,7 +560,7 @@ Claude Sonnet 5 是 Anthropic 中端主力模型的最新一代，首次在 Sonn
 | **Gemini Embedding**（text-embedding-gecko） | 2026 | $0.00015/1K | 免费 | — | Vertex AI 上的嵌入模型 |
 
 > **促销说明**：Gemini 3.6/3.7/3.8 Flash 促销价 $0.75/$3.75，有效期至 **2026-12-31**；2027 年起恢复标准价 $1.50/$7.50。缓存命中 $0.075（≤200K）/$0.15（>200K）。
-> **传闻（未官宣）**：Gemini 4 Pro（代号 Argon）灰测中，本文不收录其价格。
+> **Gemini 4 Argon（已官宣）**：2026-10-15 GA，介绍价 $2/$10（至 2026-11-30，12-01 起 $4/$20），1M 共享上下文，已入 JSON 数据集。**Gemini 4 Carbon**（2026-10-29 发布）尚未开放公开 API，暂不收录定价。
 
 ### 关键模型详解
 
@@ -613,7 +631,8 @@ Claude Sonnet 5 是 Anthropic 中端主力模型的最新一代，首次在 Sonn
 
 | 模型（API 模型名） | 发布日期 | 上下文 | 最大输出 | 并发 | 特点 |
 |-----|---------|-------|---------|-----|------|
-| **DeepSeek-V4.1-Flash**（`deepseek-flash`） | 2026-09-10 | 1M | 384K | 2500 | 最新，原生多模态，552B 非对称 MoE（输入激活 8B/输出激活 16B） |
+| **DeepSeek-V4.1-Flash-1017**（`deepseek-v4.1-flash-1017`） | 2026-10-17 | 1M | 384K | — | V4.1-Flash 迭代版，自反馈 RL 强化编程/Agent；闲时 ¥1/¥4、高峰 ¥2/¥8（缓存命中 ¥0.02/¥0.04） |
+| **DeepSeek-V4.1-Flash**（`deepseek-flash`） | 2026-09-10 | 1M | 384K | 2500 | 原生多模态，552B 非对称 MoE（输入激活 8B/输出激活 16B） |
 | **DeepSeek-V4-Pro-0813**（`deepseek-v4-pro`） | 2026-08-13 | 128K | — | 500 | 旗舰正式版，2026-09-14 后继续提供、计费不变 |
 | **DeepSeek R1**（`deepseek-reasoner`） | 2025-01-20 | 128K | — | — | 推理模型（当前底层实为 DeepSeek-V3.2，采用 DSA 注意力，¥1/¥12） |
 | **DeepSeek V3**（`deepseek-chat`） | 2024-12-26 | 128K | — | — | 对话模型 |
@@ -836,6 +855,19 @@ Claude Sonnet 5 是 Anthropic 中端主力模型的最新一代，首次在 Sonn
 
 > 说明：DeepSeek（V4-Flash-Vision-Exp 已由 V4.1-Flash 替代）、月之暗面（K3 已收录）、零一万物（2026 无新基模）与 360（仅平台/知识 RAG 模型）本期无新增通用旗舰。
 
+### 9.10 2026-11 增补（国内厂商新模型汇总，2026-11-03 联网采集）
+
+| 模型 | 厂商 | 发布 | 上下文 | 定价 | 分词器 | 特点 |
+|------|------|------|-------|------|--------|------|
+| Kimi K3.1 Pro | 月之暗面 | 2026-10-24 | 1M | ¥13/¥68（缓存命中 ¥1.3） | Moonshot BPE | 2.8 万亿总参开源旗舰（全球最大开源模型），长程 Agentic 编程；Highspeed 版 ¥26/¥136；Batch 六折 |
+| MiniMax M3.1 Flash | MiniMax | 2026-10-19 | 1M | ¥1/¥4（缓存读取 ¥0.1） | MiniMax BPE | 原生多模态输入（文/图/视频），五档思考深度，约 170 tokens/s，开源 |
+| 讯飞星火 X2.6 | 科大讯飞 | 2026-10-22 | 1M | ¥0.9/¥3.6（限时 6 折，原价 ¥1.5/¥6） | Spark BPE | 293B-A30B MoE，全国产算力训练，端云一体；1024 开发者节发布 |
+| DeepSeek-V4.1-Flash-1017 | 深度求索 | 2026-10-17 | 1M | 闲时 ¥1/¥4、高峰 ¥2/¥8（缓存命中 ¥0.02/¥0.04） | DeepSeek BPE | 552B MoE 迭代版，自反馈 RL 强化编程/Agent，384K 最大输出，闭源 |
+| 小米 MiMo-V2.6-Pro-UltraSpeed | 小米 | 2026-10-19 | 1M | ¥3/¥6（缓存命中 ¥0.025） | Qwen BPE（近似） | 基于 1T 参数 MiMo-V2.6-Pro 检查点，速度 ×10，原生全模态，开源，已上架千问平台 |
+| 蚂蚁 Ling-3.1-Flash | 蚂蚁数科 | 2026-10-29 | 1M 上限/服务 256K | ¥0.5/¥1.5（限时） | Qwen BPE（近似） | 560B-A25B 混合思考，Ling 系列开源，已上架千问/百炼平台 |
+
+> 说明：截至 2026-11-03，腾讯混元 Hy4 正式版（10-29 官宣"即将发布"）、智谱 GLM-5.4/5.5、阿里 Qwen4（官方称"训练中"）、百度 ERNIE 5.2 均未正式发布；DeepSeek V4.2/R2 无官方信息。
+
 ## 10. Token 编码效率参考
 
 ### 10.1 常见 Token 换算
@@ -982,6 +1014,11 @@ Claude Sonnet 5 是 Anthropic 中端主力模型的最新一代，首次在 Sonn
 | Qwen3.8-2.4T-A95B | 阿里云 | ¥12/¥36 | 开源 2.4T MoE，1M |
 | 混元 Hy3 | 腾讯 | ¥1.2/¥4 | 295B/A21B 开源快慢思考 |
 | Step-5-Preview | 阶跃星辰 | $1/$2.7 | 600B/A27B，10-15 开源 |
+| GPT-6.1 Terra | OpenAI | $1/$5 | GPT-6.1 中档均衡，快速 computer-use，缓存 $0.05 |
+| Gemini 4 Argon | Google | $2/$10（介绍价） | Gemini 4 首发旗舰，Arena Text 第一，1M |
+| Mistral Large 4 | Mistral | $0.7/$2.1 | 约 1T/52B 激活开源 MoE，1M，原生多模态 |
+| Muse Spark Open | Meta | $1.25/$4.25（托管参考价） | 816B/42B 激活开源 MoE，Agentic |
+| Kimi K3.1 Pro | 月之暗面 | ¥13/¥68 | 2.8 万亿总参开源旗舰，缓存 ¥1.3 |
 
 #### 性价比模型
 | 模型 | 厂商 | 价格 | 特点 |
@@ -1003,6 +1040,11 @@ Claude Sonnet 5 是 Anthropic 中端主力模型的最新一代，首次在 Sonn
 | GPT-6 Luna | OpenAI | $0.10/$0.50 | 超低价高吞吐，缓存 $0.01 |
 | Gemini 3.6 Flash | Google | $0.75/$3.75（引入价） | 2027 年起 $1.50/$7.50 |
 | GLM-5.3-FlashX | 智谱 AI | 未查到 | 200 tokens/s 高速多模态 |
+| Claude Haiku 5.5 | Anthropic | $0.10/$0.50（≤100K） | 1M 上下文轻量旗舰，>100K $0.50/$2.50 |
+| MiniMax M3.1 Flash | MiniMax | ¥1/¥4（缓存 ¥0.1） | 1M 多模态快速版，约 170 tokens/s |
+| 星火 X2.6 | 科大讯飞 | ¥0.9/¥3.6（限时 6 折） | 全国产算力 MoE，1M |
+| 蚂蚁 Ling-3.1-Flash | 蚂蚁数科 | ¥0.5/¥1.5（限时） | 560B-A25B 混合思考，开源 |
+| DeepSeek-V4.1-Flash-1017 | 深度求索 | 闲时 ¥1/¥4 | 峰谷定价迭代版，1M/384K |
 
 #### 长文本/大上下文模型
 | 模型 | 厂商 | 上下文窗口 | 编码 |
@@ -1031,6 +1073,13 @@ Claude Sonnet 5 是 Anthropic 中端主力模型的最新一代，首次在 Sonn
 | Grok 4.7 | xAI | 500K | Grok BPE |
 | Qwen3.8-2.4T-A95B | 阿里云 | 1M | Qwen BPE |
 | Step-5-Preview | 阶跃星辰 | 1M | Step BPE |
+| GPT-6.1 Terra | OpenAI | 1.05M | o200k_base |
+| Gemini 4 Argon | Google | 1M（共享） | SentencePiece |
+| Mistral Large 4 | Mistral | 1M | Mistral BPE |
+| Muse Spark Open | Meta | 1M | Llama3 BPE |
+| Kimi K3.1 Pro | 月之暗面 | 1M | Moonshot BPE |
+| MiniMax M3.1 Flash | MiniMax | 1M | MiniMax BPE |
+| 小米 MiMo-V2.6-Pro-UltraSpeed | 小米 | 1M | Qwen BPE（近似） |
 
 #### 免费模型
 | 模型 | 厂商 | 上下文 | 特点 |
@@ -1043,6 +1092,8 @@ Claude Sonnet 5 是 Anthropic 中端主力模型的最新一代，首次在 Sonn
 | Qwen2.5-7B 及以下 | 阿里云 | — | 开源小模型免费 |
 | Muse Glimmer 30B | Meta | 131K | Apache 2.0 开源多模态 Agent |
 | MiniCPM5-2B | 面壁智能 | — | 端侧开源，AA 榜 4B 以下第一 |
+| Muse Spark Open | Meta | 1M | 开放权重（Muse Model License），托管 API 收费 |
+| MiMo-V2.6-Pro-UltraSpeed | 小米 | 1M | 开源权重，API 收费（缓存命中 ¥0.025） |
 
 ---
 
@@ -1093,6 +1144,21 @@ Claude Sonnet 5 是 Anthropic 中端主力模型的最新一代，首次在 Sonn
 - 讯飞：xinghuo.xfyun.cn/sparkapi、cnr.cn/ah/kjjr/20260907/t20260907_527806967.shtml
 - 昆仑万维：chinanews.com.cn/cj/2026/05-26/10628814.shtml；商汤：sensetime.com/hk/news/51170627/、/sense-nova-u1-pro
 - 面壁：openbmb.cn/news、ithome.com/0/978/796.htm；百川：36kr.com/p/3831204618477824
+
+### 2026-11 增补来源（2026-11-03 采集）
+
+- OpenAI：openai.com/index/introducing-gpt-6-1-terra、aws.amazon.com/about-aws/whats-new/2026/10/openai-gpt-6-1-terra-on-amazon-bedrock
+- Anthropic：anthropic.com/claude-haiku-5-5、platform.claude.com/docs/en/release-notes/overview
+- Google：deepmind.google/models/（Gemini 4 Argon/Carbon）、routerplex.com（Argon 定价与上下文）
+- Mistral：mistral.ai/news/、llmtr.com（Large 4 前后定价）、openrouter.ai/mistralai/mistral-large-4-0
+- Meta：openmodels.run/models/muse-spark-open、pytorch.org/blog（Muse Spark Open 转载）
+- 月之暗面：platform.kimi.com/docs/pricing/chat、moonshot.cn（Kimi K3.1 Pro）、console.volcengine.com/ark（方舟上架公告）
+- MiniMax：minimaxai.co、platform.minimaxi.com（M3.1 Flash）、火山引擎开发者社区
+- 深度求索：api-docs.deepseek.com/zh-cn/quick_start/pricing/、/zh-cn/updates/（V4.1-Flash-1017）
+- 科大讯飞：xinghuo.xfyun.cn/sparkapi（X2.6 定价）、digital.gmw.cn/2026-10/23/content_39062959.htm
+- 小米：mimo.mi.com/models、platform.qianwenai.com/docs/changelog/models（MiMo-V2.6-Pro-UltraSpeed）
+- 蚂蚁数科：maas.antdigital.com/、developer.ant-ling.com（Ling-3.1-Flash）
+- 其他汇总：thursdai.news/releases/2026-10（2026-10 发布全记录）
 
 ## 附录：文件格式说明
 
