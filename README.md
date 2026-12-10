@@ -1,6 +1,6 @@
 # AI Token Calculator Pro
 
-> 🧮 实时 Token 计数 · 97 个模型编码速查 · K/M 十进制换算 · 88 家服务商价格对比
+> 🧮 实时 Token 计数 · 124 个模型编码速查 · K/M 十进制换算 · 114 家服务商价格对比
 
 [中文](#中文) | [English](#english)
 
@@ -15,8 +15,8 @@
 | 模块 | 说明 |
 | --- | --- |
 | 🔤 **实时分词（左栏）** | 输入任意文本即时切分 Token，每个 Token 用不同底色可视化；点击单个 Token 可查看其 **Token 内容 / ID / 位置 / 字节数**；左右分栏宽度可拖动 |
-| 🧠 **模型选择器** | 内置 92 个模型，切换后自动套用对应编码方案；模型旁显示**上下文窗口占用徽标**（绿色=充足 / 粉色=超限），实时判断文本能否装得下 |
-| 📊 **对比选项卡** | 88 家内置服务商的输入费 / 输出费 / 总费用明细表，**最便宜的一项自动高亮**，美元与人民币混合计价 |
+| 🧠 **模型选择器** | 内置 119 个模型，切换后自动套用对应编码方案；模型旁显示**上下文窗口占用徽标**（绿色=充足 / 粉色=超限），实时判断文本能否装得下 |
+| 📊 **对比选项卡** | 114 家内置服务商的输入费 / 输出费 / 总费用明细表，**最便宜的一项自动高亮**，美元与人民币混合计价 |
 | 🔢 **1K=1000 选项卡** | 专门解释 AI 行业十进制惯例（1K=1,000、1M=1,000,000，区别于计算机 1024 二进制），支持 `K / M / 千 / 万 / 亿` 简写输入 |
 | 🧬 **编码选项卡** | 全部模型家族的分词器（Tokenizer）架构、词表大小、适用模型速查表 |
 | 🖼 **图片选项卡** | 按图片尺寸（宽 × 高）估算 GPT-4o Vision 等多模态模型的图片 Token 与费用 |
@@ -75,7 +75,7 @@ npm start          # 开发模式直接启动 Electron（注意：不是启动�
 npm run dist       # 用 electron-builder 打包 portable 单文件 exe
 ```
 
-打包产物：`dist-electron\AI-Token-Calculator-Pro-1.0.0.exe`（免安装，双击即用）。
+打包产物：`dist-electron\AI-Token-Calculator-Pro-<version>.exe`（免安装，双击即用）。
 
 如果 electron-builder 在 Windows 下遇到目录重命名失败，可改用内置的自定义打包脚本：
 
@@ -103,7 +103,7 @@ ai-token-calculator/
 ├── electron-main.js           # Electron 主进程（内嵌 19876 端口服务，规避 file:// 跨域）
 ├── build-electron.js          # Electron 自定义打包脚本（electron-builder 失败时的备选）
 ├── global-ai-models.md        # 全球 AI 模型数据文档（编码 / 上下文窗口 / 价格）
-├── global-ai-models.json      # 同上的结构化版本（数据源版本 2026.11-extended，供更新 HTML 内嵌数据）
+├── global-ai-models.json      # 同上的结构化版本（数据源版本 2026.12-extended，供更新 HTML 内嵌数据）
 ├── package.json               # npm 配置与 electron-builder 打包配置
 ├── launcher.bat               # Windows 启动脚本（Node 服务，8866）
 ├── launcher.ps1               # Windows PowerShell 启动脚本（Edge --app 窗口，19876）
@@ -119,28 +119,27 @@ ai-token-calculator/
 └── .gitignore
 ```
 
-### 🧬 支持模型（HTML 模型库内嵌 97 个，选择器收录 92 个）
+### 🧬 支持模型（HTML 模型库内嵌 124 个，选择器收录 119 个）
 
 | 分类 | 代表模型 |
 | --- | --- |
-| 🌍 OpenAI | GPT-6 Astra、GPT-6.1 Terra、GPT-6 Sol/Luna、GPT-5.6 Sol/Terra/Luna、GPT-4o、GPT-4o-mini、o4-mini、Codex、Cyber、Sora |
-| 🌍 Anthropic | Claude Fable 5.1/Mythos 5.1、Opus 5.5/5、Sonnet 5.5/5、Sonnet 4.6、Haiku 5.5/4.5 |
-| 🌍 Google | Gemini 4 Argon、3.8 Flash、3.6 Flash、3.5 Flash/Flash-Lite、3.1 Pro、Veo |
+| 🌍 OpenAI | GPT-6.2 Astra/Sol、GPT-6 Cyber、Daybreak Blue 6 Sol/Luna、GPT-6 Astra、GPT-6.1 Terra、GPT-6 Sol/Luna、GPT-5.6 Sol/Terra/Luna、GPT-4o、o4-mini、Codex、Sora |
+| 🌍 Anthropic | Claude Fable 5.2/Mythos 5.2、Fable 5.1/Mythos 5.1、Opus 5.5/5、Sonnet 5.5/5、Sonnet 4.6、Haiku 5.5/4.5 |
+| 🌍 Google | Gemini 4 Argon/Carbon/Neon/Hydrogen/Live、3.8 Flash、3.6 Flash、3.5 Flash/Flash-Lite、3.1 Pro、Veo |
 | 🌍 xAI | Grok 4.7、Grok 4.6、Grok 4.5、Grok 4.3、Grok 4.20、Grok 4.20 Multi-Agent、Code Fast 1 |
-| 🌍 Meta / Mistral | Llama 3.1 405B、Llama 4 Maverick、Muse Spark Open、Muse Glimmer 30B、Mistral Large 4/Large 3、Mistral Small 4 |
+| 🌍 Meta / Amazon / Perplexity | Muse Ember 1.1、Amazon Ergo 1.0、Perplexity Sonar、Llama 4 Maverick、Llama 3.1 405B、Muse Spark Open、Muse Glimmer 30B、Mistral Large 4/Large 3、Mistral Small 4 |
 | 🇨🇳 DeepSeek | DeepSeek V4.1-Flash（deepseek-flash）、V4-Pro-0813、DeepSeek-R1 |
-| 🇨🇳 阿里云 | 通义千问 Qwen3.8-Max、Qwen3.8-2.4T-A95B、Qwen3.7-Max、Max/Plus/Long、通义万相 |
+| 🇨🇳 阿里云 | Qwen4-Max、Qwen4-35B-A3B、Qwen3.8-Flash/27B、Qwen3.8-Max、Qwen3.8-2.4T-A95B、Qwen3.7-Max、Max/Plus/Long、通义万相 |
 | 🇨🇳 小米 / 蚂蚁 | 小米 MiMo-V2.6-Pro UltraSpeed、蚂蚁 Ling-3.1-Flash |
 | 🇨🇳 字节跳动 | 豆包 Seed 2.1 Pro/Turbo、Seed 2.0 Pro/Mini、Seedance |
 | 🇨🇳 月之暗面 | Kimi K3.1 Pro、Kimi K3、Kimi K2.8 Preview、Kimi K2.7 Code |
-| 🇨🇳 百度 | 文心一言 ERNIE 5.1、ERNIE Speed |
-| 🇨🇳 智谱 AI | GLM-5.3、GLM-5.3-FlashX、GLM-5.2、GLM-4.7-Flash、CogVideoX |
-| 🇨🇳 其他国内厂商 | MiniMax-M2.5/M3/M3.1 Flash、腾讯混元 T1/Hy3、Hunyuan-a13b、Tencent Hy4 preview、零一万物 Yi-Lightning、阶跃星辰 Step-5-Preview/Step-2、讯飞星火 X2.6/X2.5/V4、商汤日日新 5.0、快手可灵、Runway |
+| 🇨🇳 百度 | ERNIE 5.5 Flash Preview、文心一言 ERNIE 5.1、ERNIE Speed |
+| 🇨🇳 智谱 AI | GLM-5.4、GLM-5.3/GLM-5.3 Instant/Flash Instant、GLM-5.3-FlashX、GLM-5.2、GLM-4.7-Flash/FlashX、CogVideoX |
+| 🇨🇳 其他国内厂商 | MiniMax M4/M3/M3.1 Flash、腾讯混元 Hy4/Hy4 flash/T1/Hy3、Hunyuan-a13b、零一万物 Yi-Lightning、阶跃星辰 Step 5/Step-5-Preview/Step-2、讯飞星火 X2.6/X2.5/V4、商汤日日新 5.0、快手可灵、Runway |
 
-> `global-ai-models.json`（2026.11-extended 版）已收录 GPT-6 Astra/6.1 Terra、Claude Haiku 5.5、Gemini 4 Argon、
-> Mistral Large 4、Muse Spark Open、DeepSeek-V4.1-Flash-1017、Kimi K3.1 Pro、MiniMax M3.1 Flash、星火 X2.6、
-> 小米 MiMo-V2.6-Pro UltraSpeed、蚂蚁 Ling-3.1-Flash 等 **119 个新一代模型**数据（HTML 模型库实测 97 个 + 88 条定价），
-> 是同步更新 HTML 内嵌模型表的数据源。
+> `global-ai-models.json`（2026.12-extended 版）已收录 **146 个模型**，其中本期新增 GPT-6.2 Astra/Sol、Claude Fable 5.2/Mythos 5.2、
+> Gemini 4 Carbon/Neon/Hydrogen/Live、Muse Ember 1.1、Amazon Ergo 1.0、Perplexity Sonar、Qwen4-Max/Qwen4-35B-A3B、MiniMax M4、
+> 腾讯 Hy4/Hy4 flash、GLM-5.4、Step 5、ERNIE 5.5 Flash Preview 等 27 条；HTML 模型库实测 124 条 + 114 条定价，是同步更新 HTML 内嵌模型表的数据源。
 
 ### 🔢 Token 编码参考
 
@@ -163,7 +162,7 @@ ai-token-calculator/
 
 | 命令 | 产物 | 适用场景 |
 | --- | --- | --- |
-| `npm run dist` | `dist-electron/AI-Token-Calculator-Pro-1.0.0.exe` | Windows 免安装单文件（官方首选） |
+| `npm run dist` | `dist-electron/AI-Token-Calculator-Pro-<version>.exe` | Windows 免安装单文件（官方首选） |
 | `node build-electron.js` | `dist-electron/*.zip`（含 exe 与运行时） | electron-builder 失败时的备选 |
 | `build-standalone.bat` | `dist-standalone/AI-Token-Calculator-{Win,Mac,Linux}.zip` | 纯 HTML + 启动器，目标机器无需 Node |
 | `build.bat` | `ai-token-calculator-{win,mac,linux}-<version>.zip` | HTML + server-embed.js，目标机器需安装 Node |
@@ -191,7 +190,7 @@ npx electron-builder --publish never   # 不递增，直接打包当前版本
 ### Overview
 
 A powerful, self-contained AI Token Calculator with real-time token visualization,
-97 embedded AI models and multi-provider price comparison (88 built-in providers, USD & CNY).
+124 embedded AI models and multi-provider price comparison (114 built-in providers, USD & CNY).
 Runs entirely in the browser; a local Node.js server or Electron wrapper unlocks the exact tokenizer.
 
 ### Features
@@ -220,7 +219,7 @@ Runs entirely in the browser; a local Node.js server or Electron wrapper unlocks
   loaded on demand via ES modules (`o200k_base`, `cl100k_base`, `p50k_base`, `p50k_edit`, `r50k_base`)
 - **Offline fallback**: encoding-family-aware ratio estimation for Chinese / English text
 - **Desktop**: Electron 43 + electron-builder (portable Windows target); alternative Python/pywebview build
-- **Data**: `global-ai-models.md` / `global-ai-models.json` (data release 2026.11-extended, 97 embedded models + 88 pricing entries)
+- **Data**: `global-ai-models.md` / `global-ai-models.json` (data release 2026.12-extended, 124 embedded models + 114 pricing entries)
 
 ### License
 

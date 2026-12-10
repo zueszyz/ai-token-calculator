@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "version": "2026.11-extended",
-    "last_updated": "2026-11-03",
+    "version": "2026.12-extended",
+    "last_updated": "2026-12-11",
     "description": "全球 AI 大模型数据文档 — 包含编码方案、上下文窗口、输入输出价格，供 token-calculator.html 更新使用",
     "sources": [
       "https://openai.com/api/pricing/",
@@ -36,117 +36,226 @@
       "https://platform.minimaxi.com",
       "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
       "https://mimo.mi.com/models",
-      "https://maas.antdigital.com/"
+      "https://maas.antdigital.com/",
+      "https://help.openai.com/articles/20001415",
+      "https://platform.claude.com/docs/en/models/fable-5-2/whats-new-fable-5-2",
+      "https://platform.claude.com/docs/en/models/mythos-5-2/overview",
+      "https://qcode.cc/en/gemini-4-api-pricing-december-2026",
+      "https://docs.grok.com/developers/release-notes",
+      "https://aws.amazon.com/products/ergo/pricing/",
+      "https://help.aliyun.com/zh/model-studio/qwen4-35b-a3b",
+      "https://platform.stepfun.com/docs/zh/guides/pricing/details.md",
+      "https://platform.kimi.ai/",
+      "https://pricemon.net/en/",
+      "https://models.litellm.ai/new-models/2026-12"
     ],
     "encoding_families": {
       "cl100k_base": {
         "vendor": "OpenAI",
         "algorithm": "BPE (Byte Pair Encoding)",
         "vocab_size": 100256,
-        "used_by": ["GPT-3.5 Turbo", "GPT-4", "GPT-4 Turbo", "Embedding Ada-002"],
-        "chars_per_token": { "en": 4, "zh": 1.6 }
+        "used_by": [
+          "GPT-3.5 Turbo",
+          "GPT-4",
+          "GPT-4 Turbo",
+          "Embedding Ada-002"
+        ],
+        "chars_per_token": {
+          "en": 4,
+          "zh": 1.6
+        }
       },
       "o200k_base": {
         "vendor": "OpenAI",
         "algorithm": "BPE (Byte Pair Encoding)",
         "vocab_size": 200000,
-        "used_by": ["GPT-4o", "o1", "o3", "GPT-5.x", "GPT-5.6.x", "GPT-6 Astra"],
-        "chars_per_token": { "en": 4, "zh": 1.5 }
+        "used_by": [
+          "GPT-4o",
+          "o1",
+          "o3",
+          "GPT-5.x",
+          "GPT-5.6.x",
+          "GPT-6 Astra"
+        ],
+        "chars_per_token": {
+          "en": 4,
+          "zh": 1.5
+        }
       },
       "p50k_base": {
         "vendor": "OpenAI",
         "algorithm": "BPE (Byte Pair Encoding)",
         "vocab_size": 50281,
-        "used_by": ["GPT-3 Davinci", "Codex 系列", "text-davinci-003"],
-        "chars_per_token": { "en": 3.6, "zh": 1.8 }
+        "used_by": [
+          "GPT-3 Davinci",
+          "Codex 系列",
+          "text-davinci-003"
+        ],
+        "chars_per_token": {
+          "en": 3.6,
+          "zh": 1.8
+        }
       },
       "SentencePiece": {
         "vendor": "Google",
         "algorithm": "SentencePiece (Unigram/BPE)",
         "vocab_size": 256000,
-        "used_by": ["Gemini 系列", "T5", "PaLM"],
-        "chars_per_token": { "en": 4.5, "zh": 1.4 }
+        "used_by": [
+          "Gemini 系列",
+          "T5",
+          "PaLM"
+        ],
+        "chars_per_token": {
+          "en": 4.5,
+          "zh": 1.4
+        }
       },
       "claude": {
         "vendor": "Anthropic",
         "algorithm": "Custom BPE",
         "vocab_size": 150000,
-        "used_by": ["Claude 3/3.5/4/5 系列"],
-        "chars_per_token": { "en": 4.2, "zh": 1.5 }
+        "used_by": [
+          "Claude 3/3.5/4/5 系列"
+        ],
+        "chars_per_token": {
+          "en": 4.2,
+          "zh": 1.5
+        }
       },
       "llama3": {
         "vendor": "Meta",
         "algorithm": "BPE (Byte Pair Encoding)",
         "vocab_size": 128256,
-        "used_by": ["Llama 3/3.1/4 系列"],
-        "chars_per_token": { "en": 3.8, "zh": 1.7 }
+        "used_by": [
+          "Llama 3/3.1/4 系列"
+        ],
+        "chars_per_token": {
+          "en": 3.8,
+          "zh": 1.7
+        }
       },
       "mistral": {
         "vendor": "Mistral AI",
         "algorithm": "BPE (Byte Pair Encoding)",
         "vocab_size": 131072,
-        "used_by": ["Mistral Large/Medium/Small 系列"],
-        "chars_per_token": { "en": 3.8, "zh": 1.7 }
+        "used_by": [
+          "Mistral Large/Medium/Small 系列"
+        ],
+        "chars_per_token": {
+          "en": 3.8,
+          "zh": 1.7
+        }
       },
       "qwen": {
         "vendor": "阿里云",
         "algorithm": "BPE (字节对编码)",
         "vocab_size": 151936,
-        "used_by": ["通义千问/Qwen 系列"],
-        "chars_per_token": { "en": 4, "zh": 1.5 }
+        "used_by": [
+          "通义千问/Qwen 系列"
+        ],
+        "chars_per_token": {
+          "en": 4,
+          "zh": 1.5
+        }
       },
       "doubao": {
         "vendor": "字节跳动",
         "algorithm": "BPE (字节对编码)",
         "vocab_size": 131072,
-        "used_by": ["豆包/Doubao 系列", "Seed 系列"],
-        "chars_per_token": { "en": 3.8, "zh": 1.5 }
+        "used_by": [
+          "豆包/Doubao 系列",
+          "Seed 系列"
+        ],
+        "chars_per_token": {
+          "en": 3.8,
+          "zh": 1.5
+        }
       },
       "deepseek": {
         "vendor": "深度求索",
         "algorithm": "BPE (字节对编码)",
         "vocab_size": 128000,
-        "used_by": ["DeepSeek-V3/V4/R1 系列"],
-        "chars_per_token": { "en": 4, "zh": 1.6 }
+        "used_by": [
+          "DeepSeek-V3/V4/R1 系列"
+        ],
+        "chars_per_token": {
+          "en": 4,
+          "zh": 1.6
+        }
       },
       "ernie": {
         "vendor": "百度",
         "algorithm": "BPE (字节对编码)",
         "vocab_size": 131072,
-        "used_by": ["文心一言/ERNIE 系列"],
-        "chars_per_token": { "en": 3.8, "zh": 1.5 }
+        "used_by": [
+          "文心一言/ERNIE 系列"
+        ],
+        "chars_per_token": {
+          "en": 3.8,
+          "zh": 1.5
+        }
       },
       "glm": {
         "vendor": "智谱 AI",
         "algorithm": "BPE (字节对编码)",
         "vocab_size": 131072,
-        "used_by": ["GLM-3/4/5 系列"],
-        "chars_per_token": { "en": 3.8, "zh": 1.5 }
+        "used_by": [
+          "GLM-3/4/5 系列"
+        ],
+        "chars_per_token": {
+          "en": 3.8,
+          "zh": 1.5
+        }
       },
       "moonshot": {
         "vendor": "月之暗面",
         "algorithm": "BPE (字节对编码)",
         "vocab_size": 131072,
-        "used_by": ["Kimi 系列"],
-        "chars_per_token": { "en": 4, "zh": 1.6 }
+        "used_by": [
+          "Kimi 系列"
+        ],
+        "chars_per_token": {
+          "en": 4,
+          "zh": 1.6
+        }
       },
       "hunyuan": {
         "vendor": "腾讯",
         "algorithm": "BPE (字节对编码)",
         "vocab_size": 131072,
-        "used_by": ["混元/Hunyuan 系列"],
-        "chars_per_token": { "en": 4, "zh": 1.6 }
+        "used_by": [
+          "混元/Hunyuan 系列"
+        ],
+        "chars_per_token": {
+          "en": 4,
+          "zh": 1.6
+        }
       },
       "minimax": {
         "vendor": "MiniMax",
         "algorithm": "BPE (字节对编码)",
         "vocab_size": 131072,
-        "used_by": ["MiniMax 系列", "海螺/Hailuo 系列"],
-        "chars_per_token": { "en": 4, "zh": 1.6 }
+        "used_by": [
+          "MiniMax 系列",
+          "海螺/Hailuo 系列"
+        ],
+        "chars_per_token": {
+          "en": 4,
+          "zh": 1.6
+        }
       }
-    }
+    },
+    "previous_version": "2026.11-extended",
+    "changelog_2026_12": [
+      "新增 OpenAI GPT-6.2 Astra（$8/$40）、GPT-6.2 Sol（$2/$10）、GPT-6 Cyber、Bedrock Daybreak Blue 6 Sol/Luna",
+      "新增 Anthropic Claude Fable 5.2 / Mythos 5.2（$8/$40，缓存读 $0.20）",
+      "Gemini 4 扩为四档：Argon/Carbon 转标准价 $4/$20，新增 Neon（$3/$15）、Hydrogen（$1.50/$7.50）与 Live 系列",
+      "新增 Meta Muse Ember 1.1、Amazon Ergo 1.0（开源权重）、Perplexity Sonar Agent API",
+      "新增国内 Qwen4-Max、Qwen4-35B-A3B、Qwen3.8-Flash/27B、MiniMax M4、腾讯 Hy4/Hy4 flash、GLM-5.4、GLM-5.3 Instant 系列、GLM-4.7-FlashX、Step 5、ERNIE 5.5 Flash Preview",
+      "修订：Gemini 4 Argon 介绍价到期；Grok 4.7 缓存与 ≥200K 翻倍口径；Mistral Large 3 / Medium 3.5 已弃用"
+    ],
+    "model_count": 146
   },
-
   "models": [
     {
       "id": "gpt-6-astra",
@@ -158,11 +267,17 @@
       "encoding": "o200k_base",
       "context_window": 1000000,
       "context_display": "~1M（官方未公布精确值）",
-      "input_price_usd": 10.00,
-      "output_price_usd": 50.00,
-      "cache_input_price_usd": 1.00,
+      "input_price_usd": 10.0,
+      "output_price_usd": 50.0,
+      "cache_input_price_usd": 1.0,
       "currency": "$",
-      "categories": ["旗舰", "推理", "代码", "多模态", "计算机使用"],
+      "categories": [
+        "旗舰",
+        "推理",
+        "代码",
+        "多模态",
+        "计算机使用"
+      ],
       "supports_images": true,
       "supports_tool_use": true,
       "notes": "Fast 模式速度 2x、价格 2x（$20/$100）；API/Azure/AWS Bedrock 提供；上下文窗口为估算值，以官方文档为准"
@@ -177,13 +292,18 @@
       "encoding": "o200k_base",
       "context_window": 1050000,
       "context_display": "1.05M",
-      "input_price_usd": 4.00,
-      "output_price_usd": 20.00,
-      "cache_input_price_usd": 0.40,
-      "long_context_input_price_usd": 8.00,
-      "long_context_output_price_usd": 30.00,
+      "input_price_usd": 4.0,
+      "output_price_usd": 20.0,
+      "cache_input_price_usd": 0.4,
+      "long_context_input_price_usd": 8.0,
+      "long_context_output_price_usd": 30.0,
       "currency": "$",
-      "categories": ["旗舰", "推理", "代码", "多模态"],
+      "categories": [
+        "旗舰",
+        "推理",
+        "代码",
+        "多模态"
+      ],
       "knowledge_cutoff": "2026-02-16",
       "supports_images": true,
       "supports_tool_use": true,
@@ -199,13 +319,17 @@
       "encoding": "o200k_base",
       "context_window": 1050000,
       "context_display": "1.05M",
-      "input_price_usd": 2.00,
-      "output_price_usd": 12.00,
-      "cache_input_price_usd": 0.20,
-      "long_context_input_price_usd": 4.00,
-      "long_context_output_price_usd": 18.00,
+      "input_price_usd": 2.0,
+      "output_price_usd": 12.0,
+      "cache_input_price_usd": 0.2,
+      "long_context_input_price_usd": 4.0,
+      "long_context_output_price_usd": 18.0,
       "currency": "$",
-      "categories": ["均衡", "推理", "代码"],
+      "categories": [
+        "均衡",
+        "推理",
+        "代码"
+      ],
       "knowledge_cutoff": "2026-02-16",
       "supports_images": true,
       "supports_tool_use": true,
@@ -221,13 +345,17 @@
       "encoding": "o200k_base",
       "context_window": 1050000,
       "context_display": "1.05M",
-      "input_price_usd": 0.20,
-      "output_price_usd": 1.20,
+      "input_price_usd": 0.2,
+      "output_price_usd": 1.2,
       "cache_input_price_usd": 0.02,
-      "long_context_input_price_usd": 0.40,
-      "long_context_output_price_usd": 1.80,
+      "long_context_input_price_usd": 0.4,
+      "long_context_output_price_usd": 1.8,
       "currency": "$",
-      "categories": ["轻量", "快速", "对话"],
+      "categories": [
+        "轻量",
+        "快速",
+        "对话"
+      ],
       "knowledge_cutoff": "2026-02-16",
       "supports_images": true,
       "supports_tool_use": true,
@@ -243,11 +371,15 @@
       "encoding": "o200k_base",
       "context_window": 1050000,
       "context_display": "1.05M",
-      "input_price_usd": 5.00,
-      "output_price_usd": 30.00,
-      "cache_input_price_usd": 0.50,
+      "input_price_usd": 5.0,
+      "output_price_usd": 30.0,
+      "cache_input_price_usd": 0.5,
       "currency": "$",
-      "categories": ["旗舰", "推理", "多模态"],
+      "categories": [
+        "旗舰",
+        "推理",
+        "多模态"
+      ],
       "knowledge_cutoff": "2025-08",
       "supports_images": true,
       "supports_tool_use": true,
@@ -263,11 +395,14 @@
       "encoding": "o200k_base",
       "context_window": 1050000,
       "context_display": "1.05M",
-      "input_price_usd": 30.00,
-      "output_price_usd": 180.00,
-      "cache_input_price_usd": 3.00,
+      "input_price_usd": 30.0,
+      "output_price_usd": 180.0,
+      "cache_input_price_usd": 3.0,
       "currency": "$",
-      "categories": ["旗舰", "专业"],
+      "categories": [
+        "旗舰",
+        "专业"
+      ],
       "notes": "272K 以上长上下文输入价格：$60/$270"
     },
     {
@@ -280,11 +415,14 @@
       "encoding": "o200k_base",
       "context_window": 272000,
       "context_display": "272K",
-      "input_price_usd": 2.50,
-      "output_price_usd": 15.00,
+      "input_price_usd": 2.5,
+      "output_price_usd": 15.0,
       "cache_input_price_usd": 0.25,
       "currency": "$",
-      "categories": ["均衡", "代码"],
+      "categories": [
+        "均衡",
+        "代码"
+      ],
       "notes": "272K 以上长上下文输入价格：$5/$22.5"
     },
     {
@@ -298,10 +436,13 @@
       "context_window": 272000,
       "context_display": "272K",
       "input_price_usd": 0.75,
-      "output_price_usd": 4.50,
+      "output_price_usd": 4.5,
       "cache_input_price_usd": 0.075,
       "currency": "$",
-      "categories": ["轻量", "代码"],
+      "categories": [
+        "轻量",
+        "代码"
+      ],
       "notes": "适合子代理和并发任务"
     },
     {
@@ -314,11 +455,14 @@
       "encoding": "o200k_base",
       "context_window": 272000,
       "context_display": "272K",
-      "input_price_usd": 0.20,
+      "input_price_usd": 0.2,
       "output_price_usd": 1.25,
       "cache_input_price_usd": 0.02,
       "currency": "$",
-      "categories": ["轻量", "快速"],
+      "categories": [
+        "轻量",
+        "快速"
+      ],
       "notes": "适合大规模批量处理任务"
     },
     {
@@ -331,11 +475,14 @@
       "encoding": "o200k_base",
       "context_window": 128000,
       "context_display": "128K",
-      "input_price_usd": 2.50,
-      "output_price_usd": 10.00,
+      "input_price_usd": 2.5,
+      "output_price_usd": 10.0,
       "cache_input_price_usd": 0.08,
       "currency": "$",
-      "categories": ["旗舰", "多模态"],
+      "categories": [
+        "旗舰",
+        "多模态"
+      ],
       "supports_images": true,
       "supports_audio": true,
       "notes": "2026年2月已从 ChatGPT 退役，API 仍可用"
@@ -351,10 +498,13 @@
       "context_window": 128000,
       "context_display": "128K",
       "input_price_usd": 0.15,
-      "output_price_usd": 0.60,
+      "output_price_usd": 0.6,
       "cache_input_price_usd": 0.018,
       "currency": "$",
-      "categories": ["轻量", "多模态"],
+      "categories": [
+        "轻量",
+        "多模态"
+      ],
       "supports_images": true,
       "notes": "性价比极高的多模态模型"
     },
@@ -368,10 +518,12 @@
       "encoding": "cl100k_base",
       "context_window": 128000,
       "context_display": "128K",
-      "input_price_usd": 10.00,
-      "output_price_usd": 30.00,
+      "input_price_usd": 10.0,
+      "output_price_usd": 30.0,
       "currency": "$",
-      "categories": ["多模态"],
+      "categories": [
+        "多模态"
+      ],
       "supports_images": true,
       "notes": "已逐步被 GPT-4o 系列取代"
     },
@@ -385,10 +537,13 @@
       "encoding": "cl100k_base",
       "context_window": 16385,
       "context_display": "16K",
-      "input_price_usd": 0.50,
-      "output_price_usd": 1.50,
+      "input_price_usd": 0.5,
+      "output_price_usd": 1.5,
       "currency": "$",
-      "categories": ["对话", "经典"],
+      "categories": [
+        "对话",
+        "经典"
+      ],
       "notes": "GPT-3.5 Turbo 0125 版本降价 50%"
     },
     {
@@ -401,10 +556,12 @@
       "encoding": "o200k_base",
       "context_window": 200000,
       "context_display": "200K",
-      "input_price_usd": 15.00,
-      "output_price_usd": 60.00,
+      "input_price_usd": 15.0,
+      "output_price_usd": 60.0,
       "currency": "$",
-      "categories": ["推理"],
+      "categories": [
+        "推理"
+      ],
       "notes": "已被 o3 系列取代"
     },
     {
@@ -417,10 +574,13 @@
       "encoding": "o200k_base",
       "context_window": 200000,
       "context_display": "200K",
-      "input_price_usd": 1.10,
-      "output_price_usd": 4.40,
+      "input_price_usd": 1.1,
+      "output_price_usd": 4.4,
       "currency": "$",
-      "categories": ["推理", "轻量"],
+      "categories": [
+        "推理",
+        "轻量"
+      ],
       "notes": "推理效果接近 o1-mini"
     },
     {
@@ -433,10 +593,13 @@
       "encoding": "o200k_base",
       "context_window": 200000,
       "context_display": "200K",
-      "input_price_usd": 4.00,
-      "output_price_usd": 16.00,
+      "input_price_usd": 4.0,
+      "output_price_usd": 16.0,
       "currency": "$",
-      "categories": ["推理", "轻量"],
+      "categories": [
+        "推理",
+        "轻量"
+      ],
       "notes": "推理轻量"
     },
     {
@@ -450,9 +613,11 @@
       "context_window": 256000,
       "context_display": "256K",
       "input_price_usd": 1.75,
-      "output_price_usd": 14.00,
+      "output_price_usd": 14.0,
       "currency": "$",
-      "categories": ["代码"],
+      "categories": [
+        "代码"
+      ],
       "notes": "Codex 代码专用"
     },
     {
@@ -465,10 +630,13 @@
       "encoding": "o200k_base",
       "context_window": 256000,
       "context_display": "256K",
-      "input_price_usd": 12.50,
-      "output_price_usd": 75.00,
+      "input_price_usd": 12.5,
+      "output_price_usd": 75.0,
       "currency": "$",
-      "categories": ["旗舰", "安全"],
+      "categories": [
+        "旗舰",
+        "安全"
+      ],
       "notes": "网络安全旗舰"
     },
     {
@@ -481,11 +649,15 @@
       "encoding": "o200k_base",
       "context_window": 1050000,
       "context_display": "1.05M",
-      "input_price_usd": 2.00,
-      "output_price_usd": 10.00,
-      "cache_input_price_usd": 0.20,
+      "input_price_usd": 2.0,
+      "output_price_usd": 10.0,
+      "cache_input_price_usd": 0.2,
       "currency": "$",
-      "categories": ["旗舰", "推理", "多模态"],
+      "categories": [
+        "旗舰",
+        "推理",
+        "多模态"
+      ],
       "supports_images": true,
       "supports_tool_use": true,
       "notes": "最大输出 128K；缓存 $0.20；价格约为 Astra 的 1/5"
@@ -500,11 +672,15 @@
       "encoding": "o200k_base",
       "context_window": 1050000,
       "context_display": "1.05M",
-      "input_price_usd": 2.00,
-      "output_price_usd": 10.00,
-      "cache_input_price_usd": 0.10,
+      "input_price_usd": 2.0,
+      "output_price_usd": 10.0,
+      "cache_input_price_usd": 0.1,
       "currency": "$",
-      "categories": ["旗舰", "推理", "多模态"],
+      "categories": [
+        "旗舰",
+        "推理",
+        "多模态"
+      ],
       "supports_images": true,
       "supports_tool_use": true,
       "notes": "最大输出 128K；缓存 $0.10"
@@ -519,11 +695,14 @@
       "encoding": "o200k_base",
       "context_window": 1050000,
       "context_display": "1.05M",
-      "input_price_usd": 0.10,
-      "output_price_usd": 0.50,
+      "input_price_usd": 0.1,
+      "output_price_usd": 0.5,
       "cache_input_price_usd": 0.01,
       "currency": "$",
-      "categories": ["轻量", "多模态"],
+      "categories": [
+        "轻量",
+        "多模态"
+      ],
       "supports_images": true,
       "notes": "缓存 $0.01；>272K 上下文费率上浮"
     },
@@ -537,11 +716,15 @@
       "encoding": "o200k_base",
       "context_window": 1050000,
       "context_display": "1.05M",
-      "input_price_usd": 1.00,
-      "output_price_usd": 5.00,
+      "input_price_usd": 1.0,
+      "output_price_usd": 5.0,
       "cache_input_price_usd": 0.05,
       "currency": "$",
-      "categories": ["均衡", "多模态", "Agent"],
+      "categories": [
+        "均衡",
+        "多模态",
+        "Agent"
+      ],
       "supports_images": true,
       "supports_tool_use": true,
       "notes": "缓存 $0.05；最大输出 128K；已上 AWS Bedrock"
@@ -556,11 +739,15 @@
       "encoding": "claude",
       "context_window": 1000000,
       "context_display": "1M",
-      "input_price_usd": 10.00,
-      "output_price_usd": 50.00,
+      "input_price_usd": 10.0,
+      "output_price_usd": 50.0,
       "cache_input_price_usd": 0.25,
       "currency": "$",
-      "categories": ["旗舰", "推理", "安全对齐"],
+      "categories": [
+        "旗舰",
+        "推理",
+        "安全对齐"
+      ],
       "notes": "缓存命中 $0.25（0.025x）；5m Cache Write $12.50、1h Cache Write $20"
     },
     {
@@ -573,11 +760,14 @@
       "encoding": "claude",
       "context_window": 1000000,
       "context_display": "1M",
-      "input_price_usd": 10.00,
-      "output_price_usd": 50.00,
+      "input_price_usd": 10.0,
+      "output_price_usd": 50.0,
       "cache_input_price_usd": 0.25,
       "currency": "$",
-      "categories": ["旗舰", "推理"],
+      "categories": [
+        "旗舰",
+        "推理"
+      ],
       "notes": "限量开放；缓存命中 $0.25"
     },
     {
@@ -590,11 +780,15 @@
       "encoding": "claude",
       "context_window": 1000000,
       "context_display": "1M",
-      "input_price_usd": 10.00,
-      "output_price_usd": 50.00,
-      "cache_input_price_usd": 1.00,
+      "input_price_usd": 10.0,
+      "output_price_usd": 50.0,
+      "cache_input_price_usd": 1.0,
       "currency": "$",
-      "categories": ["旗舰", "推理", "安全对齐"],
+      "categories": [
+        "旗舰",
+        "推理",
+        "安全对齐"
+      ],
       "notes": "Mythos-class with safeguards；缓存命中 $1.00"
     },
     {
@@ -607,10 +801,13 @@
       "encoding": "claude",
       "context_window": 1000000,
       "context_display": "1M",
-      "input_price_usd": 10.00,
-      "output_price_usd": 50.00,
+      "input_price_usd": 10.0,
+      "output_price_usd": 50.0,
       "currency": "$",
-      "categories": ["旗舰", "推理"],
+      "categories": [
+        "旗舰",
+        "推理"
+      ],
       "notes": "Glasswing-only；safeguards lifted"
     },
     {
@@ -623,11 +820,14 @@
       "encoding": "claude",
       "context_window": 200000,
       "context_display": "200K",
-      "input_price_usd": 5.00,
-      "output_price_usd": 25.00,
-      "cache_input_price_usd": 0.50,
+      "input_price_usd": 5.0,
+      "output_price_usd": 25.0,
+      "cache_input_price_usd": 0.5,
       "currency": "$",
-      "categories": ["旗舰", "多模态"],
+      "categories": [
+        "旗舰",
+        "多模态"
+      ],
       "supports_images": true,
       "notes": "可选 fast mode：$10/$50，速度快 2.5 倍，价格为 Opus 4.7 fast 的 1/3"
     },
@@ -641,11 +841,14 @@
       "encoding": "claude",
       "context_window": 200000,
       "context_display": "200K",
-      "input_price_usd": 5.00,
-      "output_price_usd": 25.00,
-      "cache_input_price_usd": 0.50,
+      "input_price_usd": 5.0,
+      "output_price_usd": 25.0,
+      "cache_input_price_usd": 0.5,
       "currency": "$",
-      "categories": ["旗舰", "多模态"],
+      "categories": [
+        "旗舰",
+        "多模态"
+      ],
       "supports_images": true,
       "notes": "已被 Opus 4.8 取代"
     },
@@ -659,10 +862,13 @@
       "encoding": "claude",
       "context_window": 200000,
       "context_display": "200K",
-      "input_price_usd": 5.00,
-      "output_price_usd": 25.00,
+      "input_price_usd": 5.0,
+      "output_price_usd": 25.0,
       "currency": "$",
-      "categories": ["旗舰", "多模态"],
+      "categories": [
+        "旗舰",
+        "多模态"
+      ],
       "supports_images": true,
       "notes": "已被 Opus 4.7 取代"
     },
@@ -676,10 +882,13 @@
       "encoding": "claude",
       "context_window": 200000,
       "context_display": "200K",
-      "input_price_usd": 5.00,
-      "output_price_usd": 25.00,
+      "input_price_usd": 5.0,
+      "output_price_usd": 25.0,
       "currency": "$",
-      "categories": ["旗舰", "多模态"],
+      "categories": [
+        "旗舰",
+        "多模态"
+      ],
       "supports_images": true,
       "notes": "2026年6月已退役"
     },
@@ -693,11 +902,14 @@
       "encoding": "claude",
       "context_window": 1000000,
       "context_display": "1M",
-      "input_price_usd": 2.00,
-      "output_price_usd": 10.00,
-      "cache_input_price_usd": 0.20,
+      "input_price_usd": 2.0,
+      "output_price_usd": 10.0,
+      "cache_input_price_usd": 0.2,
       "currency": "$",
-      "categories": ["均衡", "多模态"],
+      "categories": [
+        "均衡",
+        "多模态"
+      ],
       "supports_images": true,
       "notes": "$2/$10 永久标准价（原 2026-09-01 涨至 $3/$15 计划取消）；新 Tokenizer，同文本约 +30% tokens"
     },
@@ -711,10 +923,13 @@
       "encoding": "claude",
       "context_window": 200000,
       "context_display": "200K",
-      "input_price_usd": 3.00,
-      "output_price_usd": 15.00,
+      "input_price_usd": 3.0,
+      "output_price_usd": 15.0,
       "currency": "$",
-      "categories": ["均衡", "多模态"],
+      "categories": [
+        "均衡",
+        "多模态"
+      ],
       "supports_images": true,
       "notes": "200K 以上长上下文价格已取消（2026-04-22）"
     },
@@ -728,10 +943,13 @@
       "encoding": "claude",
       "context_window": 200000,
       "context_display": "200K",
-      "input_price_usd": 1.00,
-      "output_price_usd": 5.00,
+      "input_price_usd": 1.0,
+      "output_price_usd": 5.0,
       "currency": "$",
-      "categories": ["轻量", "多模态"],
+      "categories": [
+        "轻量",
+        "多模态"
+      ],
       "supports_images": true,
       "notes": "适合高频低精度场景"
     },
@@ -745,11 +963,14 @@
       "encoding": "claude",
       "context_window": 200000,
       "context_display": "200K",
-      "input_price_usd": 5.00,
-      "output_price_usd": 25.00,
-      "cache_input_price_usd": 0.50,
+      "input_price_usd": 5.0,
+      "output_price_usd": 25.0,
+      "cache_input_price_usd": 0.5,
       "currency": "$",
-      "categories": ["旗舰", "多模态"],
+      "categories": [
+        "旗舰",
+        "多模态"
+      ],
       "supports_images": true,
       "notes": "4.6 前一代，仍活跃在售"
     },
@@ -763,11 +984,14 @@
       "encoding": "claude",
       "context_window": 1000000,
       "context_display": "1M",
-      "input_price_usd": 5.00,
-      "output_price_usd": 25.00,
-      "cache_input_price_usd": 0.50,
+      "input_price_usd": 5.0,
+      "output_price_usd": 25.0,
+      "cache_input_price_usd": 0.5,
       "currency": "$",
-      "categories": ["旗舰", "推理"],
+      "categories": [
+        "旗舰",
+        "推理"
+      ],
       "supports_images": true,
       "supports_tool_use": true,
       "notes": "1M 上下文无阶梯加价；缓存读 $0.50"
@@ -782,11 +1006,14 @@
       "encoding": "claude",
       "context_window": 1000000,
       "context_display": "1M",
-      "input_price_usd": 4.00,
-      "output_price_usd": 20.00,
-      "cache_input_price_usd": 0.20,
+      "input_price_usd": 4.0,
+      "output_price_usd": 20.0,
+      "cache_input_price_usd": 0.2,
       "currency": "$",
-      "categories": ["旗舰", "推理"],
+      "categories": [
+        "旗舰",
+        "推理"
+      ],
       "supports_images": true,
       "supports_tool_use": true,
       "notes": "1M 上下文无阶梯加价；缓存读 $0.20"
@@ -801,10 +1028,14 @@
       "encoding": "claude",
       "context_window": 1000000,
       "context_display": "1M",
-      "input_price_usd": 2.00,
-      "output_price_usd": 10.00,
+      "input_price_usd": 2.0,
+      "output_price_usd": 10.0,
       "currency": "$",
-      "categories": ["均衡", "推理", "代码"],
+      "categories": [
+        "均衡",
+        "推理",
+        "代码"
+      ],
       "supports_images": true,
       "supports_tool_use": true,
       "notes": "1M 上下文；Claude 4.7 起新分词器（同文本 token 约多 30%）"
@@ -819,10 +1050,13 @@
       "encoding": "claude",
       "context_window": 1000000,
       "context_display": "1M",
-      "input_price_usd": 0.10,
-      "output_price_usd": 0.50,
+      "input_price_usd": 0.1,
+      "output_price_usd": 0.5,
       "currency": "$",
-      "categories": ["轻量", "推理"],
+      "categories": [
+        "轻量",
+        "推理"
+      ],
       "supports_images": true,
       "supports_tool_use": true,
       "notes": "分段定价：≤100K 提示 $0.10/$0.50，>100K $0.50/$2.50；5m 缓存写入 $0.125；最大输出 128K"
@@ -840,10 +1074,13 @@
       "input_price_usd": 0.75,
       "output_price_usd": 3.75,
       "cache_input_price_usd": 0.075,
-      "standard_input_price_usd": 1.50,
-      "standard_output_price_usd": 7.50,
+      "standard_input_price_usd": 1.5,
+      "standard_output_price_usd": 7.5,
       "currency": "$",
-      "categories": ["轻量", "多模态"],
+      "categories": [
+        "轻量",
+        "多模态"
+      ],
       "supports_images": true,
       "supports_video": true,
       "notes": "促销价 $0.75/$3.75 至 2026-12-31；2027 起恢复 $1.5/$7.5；缓存命中 $0.075(≤200K)/$0.15(>200K)"
@@ -858,11 +1095,14 @@
       "encoding": "SentencePiece",
       "context_window": 1048576,
       "context_display": "1M",
-      "input_price_usd": 1.50,
-      "output_price_usd": 9.00,
+      "input_price_usd": 1.5,
+      "output_price_usd": 9.0,
       "cache_input_price_usd": 0.1875,
       "currency": "$",
-      "categories": ["轻量", "多模态"],
+      "categories": [
+        "轻量",
+        "多模态"
+      ],
       "supports_images": true,
       "supports_video": true,
       "notes": "另有 Flash-Lite 版 $0.30/$2.50"
@@ -877,10 +1117,13 @@
       "encoding": "SentencePiece",
       "context_window": 1048576,
       "context_display": "1M",
-      "input_price_usd": 2.00,
-      "output_price_usd": 12.00,
+      "input_price_usd": 2.0,
+      "output_price_usd": 12.0,
       "currency": "$",
-      "categories": ["旗舰", "多模态"],
+      "categories": [
+        "旗舰",
+        "多模态"
+      ],
       "supports_images": true,
       "supports_video": true,
       "notes": "200K 以上长上下文价格：$4/$18"
@@ -896,9 +1139,12 @@
       "context_window": 1048576,
       "context_display": "1M",
       "input_price_usd": 0.25,
-      "output_price_usd": 1.50,
+      "output_price_usd": 1.5,
       "currency": "$",
-      "categories": ["轻量", "快速"],
+      "categories": [
+        "轻量",
+        "快速"
+      ],
       "notes": "Google 目前最便宜的多模态模型"
     },
     {
@@ -912,9 +1158,12 @@
       "context_window": 2097152,
       "context_display": "2M",
       "input_price_usd": 1.25,
-      "output_price_usd": 10.00,
+      "output_price_usd": 10.0,
       "currency": "$",
-      "categories": ["旗舰", "多模态"],
+      "categories": [
+        "旗舰",
+        "多模态"
+      ],
       "supports_images": true,
       "notes": "200K 以上长上下文价格：$2.50/$15；2026年6月已退役"
     },
@@ -928,10 +1177,13 @@
       "encoding": "SentencePiece",
       "context_window": 1048576,
       "context_display": "1M",
-      "input_price_usd": 0.30,
-      "output_price_usd": 2.50,
+      "input_price_usd": 0.3,
+      "output_price_usd": 2.5,
       "currency": "$",
-      "categories": ["轻量", "多模态"],
+      "categories": [
+        "轻量",
+        "多模态"
+      ],
       "supports_images": true,
       "notes": "2026年6月已退役"
     },
@@ -945,10 +1197,13 @@
       "encoding": "SentencePiece",
       "context_window": 1048576,
       "context_display": "1M",
-      "input_price_usd": 0.10,
-      "output_price_usd": 0.40,
+      "input_price_usd": 0.1,
+      "output_price_usd": 0.4,
       "currency": "$",
-      "categories": ["轻量", "快速"],
+      "categories": [
+        "轻量",
+        "快速"
+      ],
       "notes": "已被 Gemini 3.1 Flash-Lite 取代"
     },
     {
@@ -961,10 +1216,13 @@
       "encoding": "SentencePiece",
       "context_window": 1000000,
       "context_display": "1M",
-      "input_price_usd": 0.50,
-      "output_price_usd": 3.00,
+      "input_price_usd": 0.5,
+      "output_price_usd": 3.0,
       "currency": "$",
-      "categories": ["轻量", "预览"],
+      "categories": [
+        "轻量",
+        "预览"
+      ],
       "notes": "早一代预览版"
     },
     {
@@ -980,7 +1238,10 @@
       "input_price_usd": 0.75,
       "output_price_usd": 3.75,
       "currency": "$",
-      "categories": ["轻量", "多模态"],
+      "categories": [
+        "轻量",
+        "多模态"
+      ],
       "supports_images": true,
       "notes": "引入价 $0.75/$3.75，2027-01-01 起 $1.50/$7.50；最大输出 65,536"
     },
@@ -994,10 +1255,12 @@
       "encoding": "SentencePiece",
       "context_window": 1048576,
       "context_display": "1M",
-      "input_price_usd": 0.30,
-      "output_price_usd": 2.50,
+      "input_price_usd": 0.3,
+      "output_price_usd": 2.5,
       "currency": "$",
-      "categories": ["轻量"],
+      "categories": [
+        "轻量"
+      ],
       "notes": "最大输出 65K；350 tokens/s"
     },
     {
@@ -1005,19 +1268,23 @@
       "vendor": "Google",
       "provider": "Google",
       "name": "Gemini 4 Argon",
-      "description": "Gemini 4 首发旗舰，Arena Text 第一名，1M 共享上下文",
-      "release_date": "2026-10-15",
+      "description": "Gemini 4 首发旗舰（2026-10-13 全球 GA），Arena Text 第一，1,048,576 共享上下文",
+      "release_date": "2026-10-13",
       "encoding": "SentencePiece",
       "context_window": 1048576,
       "context_display": "1M",
-      "input_price_usd": 2.00,
-      "output_price_usd": 10.00,
-      "cache_input_price_usd": 0.10,
+      "input_price_usd": 4.0,
+      "output_price_usd": 20.0,
+      "cache_input_price_usd": 0.2,
       "currency": "$",
-      "categories": ["旗舰", "推理", "长文本"],
+      "categories": [
+        "旗舰",
+        "推理",
+        "长文本"
+      ],
       "supports_images": true,
       "supports_tool_use": true,
-      "notes": "介绍期 $2/$10（至 2026-11-30，12-01 起 $4/$20）；缓存输入 95% 折扣（介绍期 $0.10/标准 $0.20）"
+      "notes": "介绍价 $2/$10 已于 2026-11-30 结束，2026-12-01 起 $4/$20；缓存 $0.20；无长上下文阶梯加价"
     },
     {
       "id": "grok-4.6",
@@ -1029,10 +1296,13 @@
       "encoding": "grok",
       "context_window": 500000,
       "context_display": "500K",
-      "input_price_usd": 2.00,
-      "output_price_usd": 6.00,
+      "input_price_usd": 2.0,
+      "output_price_usd": 6.0,
       "currency": "$",
-      "categories": ["旗舰", "多模态"],
+      "categories": [
+        "旗舰",
+        "多模态"
+      ],
       "notes": "Grok 4.1 Fast/4/3 已于 2026-05-15 退役，旧调用按 4.3 费率计费"
     },
     {
@@ -1045,11 +1315,14 @@
       "encoding": "grok",
       "context_window": 500000,
       "context_display": "500K",
-      "input_price_usd": 2.00,
-      "output_price_usd": 6.00,
-      "cache_input_price_usd": 0.30,
+      "input_price_usd": 2.0,
+      "output_price_usd": 6.0,
+      "cache_input_price_usd": 0.3,
       "currency": "$",
-      "categories": ["旗舰", "多模态"],
+      "categories": [
+        "旗舰",
+        "多模态"
+      ],
       "notes": "缓存命中 $0.30"
     },
     {
@@ -1063,9 +1336,12 @@
       "context_window": 1000000,
       "context_display": "1M",
       "input_price_usd": 1.25,
-      "output_price_usd": 2.50,
+      "output_price_usd": 2.5,
       "currency": "$",
-      "categories": ["均衡", "旗舰"],
+      "categories": [
+        "均衡",
+        "旗舰"
+      ],
       "notes": "退役旧模型调用按此费率计费"
     },
     {
@@ -1078,10 +1354,13 @@
       "encoding": "grok",
       "context_window": 1000000,
       "context_display": "1M",
-      "input_price_usd": 5.00,
-      "output_price_usd": 25.00,
+      "input_price_usd": 5.0,
+      "output_price_usd": 25.0,
       "currency": "$",
-      "categories": ["旗舰", "推理"],
+      "categories": [
+        "旗舰",
+        "推理"
+      ],
       "notes": "另有 grok-build-0.1 代码特化模型 $1/$2、256K"
     },
     {
@@ -1094,10 +1373,13 @@
       "encoding": "grok",
       "context_window": 2000000,
       "context_display": "2M",
-      "input_price_usd": 10.00,
-      "output_price_usd": 50.00,
+      "input_price_usd": 10.0,
+      "output_price_usd": 50.0,
       "currency": "$",
-      "categories": ["旗舰", "推理"],
+      "categories": [
+        "旗舰",
+        "推理"
+      ],
       "notes": "4 智能体并行辩论"
     },
     {
@@ -1110,11 +1392,14 @@
       "encoding": "grok",
       "context_window": 256000,
       "context_display": "256K",
-      "input_price_usd": 0.20,
-      "output_price_usd": 1.50,
+      "input_price_usd": 0.2,
+      "output_price_usd": 1.5,
       "cache_input_price_usd": 0.02,
       "currency": "$",
-      "categories": ["代码", "快速"],
+      "categories": [
+        "代码",
+        "快速"
+      ],
       "notes": "代码特化，190 tok/s"
     },
     {
@@ -1127,10 +1412,12 @@
       "encoding": "grok",
       "context_window": 1000000,
       "context_display": "1M",
-      "input_price_usd": 3.00,
-      "output_price_usd": 15.00,
+      "input_price_usd": 3.0,
+      "output_price_usd": 15.0,
       "currency": "$",
-      "categories": ["旗舰"],
+      "categories": [
+        "旗舰"
+      ],
       "notes": "xAI 早期主力仍在售"
     },
     {
@@ -1143,11 +1430,14 @@
       "encoding": "grok",
       "context_window": 500000,
       "context_display": "500K",
-      "input_price_usd": 2.00,
-      "output_price_usd": 6.00,
-      "cache_input_price_usd": 0.50,
+      "input_price_usd": 2.0,
+      "output_price_usd": 6.0,
+      "cache_input_price_usd": 0.5,
       "currency": "$",
-      "categories": ["旗舰", "代码"],
+      "categories": [
+        "旗舰",
+        "代码"
+      ],
       "supports_tool_use": true,
       "notes": "缓存 $0.50；≥200K 上下文输入/输出价格翻倍"
     },
@@ -1164,14 +1454,18 @@
       "context_display": "1M",
       "max_output": 393216,
       "input_price_usd": 0.15,
-      "output_price_usd": 0.60,
+      "output_price_usd": 0.6,
       "cache_input_price_usd": 0.003,
-      "peak_input_price_usd": 0.30,
-      "peak_output_price_usd": 1.20,
+      "peak_input_price_usd": 0.3,
+      "peak_output_price_usd": 1.2,
       "peak_cache_input_price_usd": 0.006,
       "max_concurrency": 2500,
       "currency": "$",
-      "categories": ["快速", "多模态", "轻量"],
+      "categories": [
+        "快速",
+        "多模态",
+        "轻量"
+      ],
       "supports_images": true,
       "notes": "价格为闲时；旧名 deepseek-v4-flash/deepseek-v4-flash-vision-exp 均路由至此；峰谷时段见 md 第7章"
     },
@@ -1194,7 +1488,11 @@
       "peak_cache_input_price_usd": 0.044,
       "max_concurrency": 500,
       "currency": "$",
-      "categories": ["旗舰", "推理", "代码"],
+      "categories": [
+        "旗舰",
+        "推理",
+        "代码"
+      ],
       "notes": "价格为闲时；2026-08-17 起峰谷定价，闲时约为高峰一半"
     },
     {
@@ -1211,7 +1509,9 @@
       "output_price_usd": 0.42,
       "cache_input_price_usd": 0.035,
       "currency": "$",
-      "categories": ["推理"],
+      "categories": [
+        "推理"
+      ],
       "notes": "2025年8月 V3/R1 价格统一；可缓存输入为原价 1/4"
     },
     {
@@ -1225,10 +1525,12 @@
       "context_window": 128000,
       "context_display": "128K",
       "input_price_usd": 0.14,
-      "output_price_usd": 1.00,
+      "output_price_usd": 1.0,
       "cache_input_price_usd": 0.014,
       "currency": "$",
-      "categories": ["对话"],
+      "categories": [
+        "对话"
+      ],
       "notes": "2025年9月输出价格从 ¥2 涨至 ¥12（约 $1.38）"
     },
     {
@@ -1242,10 +1544,13 @@
       "encoding": "deepseek",
       "context_window": 128000,
       "context_display": "128K",
-      "input_price_cny": 1.00,
-      "output_price_cny": 12.00,
+      "input_price_cny": 1.0,
+      "output_price_cny": 12.0,
       "currency": "¥",
-      "categories": ["推理", "数学"],
+      "categories": [
+        "推理",
+        "数学"
+      ],
       "notes": "IMO/IOI 金牌级数学，无工具调用"
     },
     {
@@ -1259,11 +1564,15 @@
       "encoding": "deepseek",
       "context_window": 1000000,
       "context_display": "1M",
-      "input_price_cny": 2.00,
-      "output_price_cny": 8.00,
+      "input_price_cny": 2.0,
+      "output_price_cny": 8.0,
       "cache_input_price_cny": 0.04,
       "currency": "¥",
-      "categories": ["快速", "推理", "长文本"],
+      "categories": [
+        "快速",
+        "推理",
+        "长文本"
+      ],
       "notes": "峰谷定价：闲时输入 ¥1/输出 ¥4，高峰 ¥2/¥8；缓存命中闲时 ¥0.02/高峰 ¥0.04；表中取高峰价"
     },
     {
@@ -1276,10 +1585,12 @@
       "encoding": "claude",
       "context_window": 1000000,
       "context_display": "1M",
-      "input_price_usd": 10.00,
-      "output_price_usd": 40.00,
+      "input_price_usd": 10.0,
+      "output_price_usd": 40.0,
       "currency": "$",
-      "categories": ["旗舰"],
+      "categories": [
+        "旗舰"
+      ],
       "notes": "Amazon 自研大模型"
     },
     {
@@ -1293,9 +1604,11 @@
       "context_window": 500000,
       "context_display": "500K",
       "input_price_usd": 1.51,
-      "output_price_usd": 12.50,
+      "output_price_usd": 12.5,
       "currency": "$",
-      "categories": ["均衡"],
+      "categories": [
+        "均衡"
+      ],
       "notes": "已更新价格"
     },
     {
@@ -1311,7 +1624,9 @@
       "input_price_usd": 0.36,
       "output_price_usd": 3.01,
       "currency": "$",
-      "categories": ["轻量"],
+      "categories": [
+        "轻量"
+      ],
       "notes": ""
     },
     {
@@ -1325,10 +1640,13 @@
       "context_window": 1048576,
       "context_display": "1M",
       "max_output": 134246,
-      "input_price_cny": 12.00,
-      "output_price_cny": 36.00,
+      "input_price_cny": 12.0,
+      "output_price_cny": 36.0,
       "currency": "¥",
-      "categories": ["旗舰", "长文本"],
+      "categories": [
+        "旗舰",
+        "长文本"
+      ],
       "notes": "2.4 万亿 MoE"
     },
     {
@@ -1341,11 +1659,15 @@
       "encoding": "qwen",
       "context_window": 1000000,
       "context_display": "1M",
-      "input_price_cny": 12.00,
-      "output_price_cny": 36.00,
-      "cache_input_price_cny": 1.50,
+      "input_price_cny": 12.0,
+      "output_price_cny": 36.0,
+      "cache_input_price_cny": 1.5,
       "currency": "¥",
-      "categories": ["旗舰", "开源", "长文本"],
+      "categories": [
+        "旗舰",
+        "开源",
+        "长文本"
+      ],
       "notes": "开源权重；缓存命中 ¥1.5"
     },
     {
@@ -1358,11 +1680,15 @@
       "encoding": "qwen",
       "context_window": 1000000,
       "context_display": "1M",
-      "input_price_cny": 3.00,
-      "output_price_cny": 6.00,
+      "input_price_cny": 3.0,
+      "output_price_cny": 6.0,
       "cache_input_price_cny": 0.025,
       "currency": "¥",
-      "categories": ["快速", "开源", "多模态"],
+      "categories": [
+        "快速",
+        "开源",
+        "多模态"
+      ],
       "supports_images": true,
       "notes": "开源权重；缓存命中 ¥0.025；已上架千问平台（编码按 Qwen BPE 近似估算）"
     },
@@ -1376,10 +1702,13 @@
       "encoding": "qwen",
       "context_window": 1048576,
       "context_display": "1M",
-      "input_price_cny": 6.00,
-      "output_price_cny": 18.00,
+      "input_price_cny": 6.0,
+      "output_price_cny": 18.0,
       "currency": "¥",
-      "categories": ["旗舰", "长文本"],
+      "categories": [
+        "旗舰",
+        "长文本"
+      ],
       "notes": "另有 Qwen3.7-Plus 按上下文分档 ¥1.6–4.8/¥6.4–19.2"
     },
     {
@@ -1391,10 +1720,12 @@
       "encoding": "qwen",
       "context_window": 32768,
       "context_display": "32K",
-      "input_price_cny": 2.00,
-      "output_price_cny": 6.00,
+      "input_price_cny": 2.0,
+      "output_price_cny": 6.0,
       "currency": "¥",
-      "categories": ["旗舰"],
+      "categories": [
+        "旗舰"
+      ],
       "notes": ""
     },
     {
@@ -1406,10 +1737,12 @@
       "encoding": "qwen",
       "context_window": 131072,
       "context_display": "128K",
-      "input_price_cny": 0.80,
-      "output_price_cny": 2.00,
+      "input_price_cny": 0.8,
+      "output_price_cny": 2.0,
       "currency": "¥",
-      "categories": ["均衡"],
+      "categories": [
+        "均衡"
+      ],
       "notes": ""
     },
     {
@@ -1421,10 +1754,13 @@
       "encoding": "qwen",
       "context_window": 8192,
       "context_display": "8K",
-      "input_price_cny": 0.30,
-      "output_price_cny": 0.60,
+      "input_price_cny": 0.3,
+      "output_price_cny": 0.6,
       "currency": "¥",
-      "categories": ["快速", "轻量"],
+      "categories": [
+        "快速",
+        "轻量"
+      ],
       "notes": ""
     },
     {
@@ -1436,10 +1772,12 @@
       "encoding": "qwen",
       "context_window": 10485760,
       "context_display": "10M",
-      "input_price_cny": 0.50,
-      "output_price_cny": 2.00,
+      "input_price_cny": 0.5,
+      "output_price_cny": 2.0,
       "currency": "¥",
-      "categories": ["长文本"],
+      "categories": [
+        "长文本"
+      ],
       "notes": ""
     },
     {
@@ -1452,10 +1790,12 @@
       "encoding": "doubao",
       "context_window": 262144,
       "context_display": "256K",
-      "input_price_cny": 6.00,
-      "output_price_cny": 30.00,
+      "input_price_cny": 6.0,
+      "output_price_cny": 30.0,
       "currency": "¥",
-      "categories": ["旗舰"],
+      "categories": [
+        "旗舰"
+      ],
       "notes": "另有 Seed 2.1 Turbo ¥3/¥15"
     },
     {
@@ -1468,10 +1808,13 @@
       "encoding": "doubao",
       "context_window": 262144,
       "context_display": "256K",
-      "input_price_cny": 3.00,
-      "output_price_cny": 15.00,
+      "input_price_cny": 3.0,
+      "output_price_cny": 15.0,
       "currency": "¥",
-      "categories": ["均衡", "快速"],
+      "categories": [
+        "均衡",
+        "快速"
+      ],
       "notes": "缓存存储 ¥0.017/百万token/小时"
     },
     {
@@ -1483,10 +1826,12 @@
       "encoding": "doubao",
       "context_window": 262144,
       "context_display": "256K",
-      "input_price_cny": 3.20,
-      "output_price_cny": 16.00,
+      "input_price_cny": 3.2,
+      "output_price_cny": 16.0,
       "currency": "¥",
-      "categories": ["旗舰"],
+      "categories": [
+        "旗舰"
+      ],
       "notes": "≤32K ¥3.2/¥16；≤128K ¥4.8/¥24；≤256K ¥9.6/¥48（此处取最低价档）"
     },
     {
@@ -1498,10 +1843,13 @@
       "encoding": "doubao",
       "context_window": 131072,
       "context_display": "128K",
-      "input_price_cny": 0.20,
-      "output_price_cny": 2.00,
+      "input_price_cny": 0.2,
+      "output_price_cny": 2.0,
       "currency": "¥",
-      "categories": ["快速", "轻量"],
+      "categories": [
+        "快速",
+        "轻量"
+      ],
       "notes": ""
     },
     {
@@ -1513,10 +1861,12 @@
       "encoding": "doubao",
       "context_window": 131072,
       "context_display": "128K",
-      "input_price_cny": 0.80,
-      "output_price_cny": 2.00,
+      "input_price_cny": 0.8,
+      "output_price_cny": 2.0,
       "currency": "¥",
-      "categories": ["均衡"],
+      "categories": [
+        "均衡"
+      ],
       "notes": ""
     },
     {
@@ -1528,10 +1878,12 @@
       "encoding": "doubao",
       "context_window": 131072,
       "context_display": "128K",
-      "input_price_cny": 0.10,
-      "output_price_cny": 0.10,
+      "input_price_cny": 0.1,
+      "output_price_cny": 0.1,
       "currency": "¥",
-      "categories": ["轻量"],
+      "categories": [
+        "轻量"
+      ],
       "notes": "输入输出同价，适合大规模批处理"
     },
     {
@@ -1545,10 +1897,13 @@
       "encoding": "doubao",
       "context_window": 1000000,
       "context_display": "1M",
-      "input_price_cny": 6.00,
-      "output_price_cny": 30.00,
+      "input_price_cny": 6.0,
+      "output_price_cny": 30.0,
       "currency": "¥",
-      "categories": ["旗舰", "长文本"],
+      "categories": [
+        "旗舰",
+        "长文本"
+      ],
       "notes": "Pro 1M 上下文版"
     },
     {
@@ -1560,10 +1915,13 @@
       "encoding": "hunyuan",
       "context_window": 131072,
       "context_display": "128K",
-      "input_price_cny": 1.00,
-      "output_price_cny": 4.00,
+      "input_price_cny": 1.0,
+      "output_price_cny": 4.0,
       "currency": "¥",
-      "categories": ["旗舰", "推理"],
+      "categories": [
+        "旗舰",
+        "推理"
+      ],
       "notes": "旗舰推理模型中价格优势明显"
     },
     {
@@ -1575,10 +1933,12 @@
       "encoding": "hunyuan",
       "context_window": 131072,
       "context_display": "128K",
-      "input_price_cny": 0.80,
-      "output_price_cny": 2.00,
+      "input_price_cny": 0.8,
+      "output_price_cny": 2.0,
       "currency": "¥",
-      "categories": ["均衡"],
+      "categories": [
+        "均衡"
+      ],
       "notes": ""
     },
     {
@@ -1590,10 +1950,12 @@
       "encoding": "hunyuan",
       "context_window": 131072,
       "context_display": "128K",
-      "input_price_cny": 0.50,
-      "output_price_cny": 1.00,
+      "input_price_cny": 0.5,
+      "output_price_cny": 1.0,
       "currency": "¥",
-      "categories": ["对话"],
+      "categories": [
+        "对话"
+      ],
       "notes": ""
     },
     {
@@ -1606,10 +1968,12 @@
       "encoding": "hunyuan",
       "context_window": 128000,
       "context_display": "128K",
-      "input_price_cny": 0.50,
-      "output_price_cny": 2.00,
+      "input_price_cny": 0.5,
+      "output_price_cny": 2.0,
       "currency": "¥",
-      "categories": ["推理"],
+      "categories": [
+        "推理"
+      ],
       "notes": "默认推理主力，13B 激活"
     },
     {
@@ -1625,7 +1989,9 @@
       "input_price_cny": null,
       "output_price_cny": null,
       "currency": "¥",
-      "categories": ["预览"],
+      "categories": [
+        "预览"
+      ],
       "notes": "770B/49B 激活，价格未公布"
     },
     {
@@ -1638,11 +2004,14 @@
       "encoding": "hunyuan",
       "context_window": 262144,
       "context_display": "256K",
-      "input_price_cny": 1.20,
-      "output_price_cny": 4.00,
-      "cache_input_price_cny": 0.40,
+      "input_price_cny": 1.2,
+      "output_price_cny": 4.0,
+      "cache_input_price_cny": 0.4,
       "currency": "¥",
-      "categories": ["旗舰", "开源"],
+      "categories": [
+        "旗舰",
+        "开源"
+      ],
       "notes": "preview 2026-04-23，正式版 2026-07-06；开源权重"
     },
     {
@@ -1654,10 +2023,12 @@
       "encoding": "ernie",
       "context_window": 131072,
       "context_display": "128K",
-      "input_price_cny": 4.00,
-      "output_price_cny": 18.00,
+      "input_price_cny": 4.0,
+      "output_price_cny": 18.0,
       "currency": "¥",
-      "categories": ["旗舰"],
+      "categories": [
+        "旗舰"
+      ],
       "notes": ""
     },
     {
@@ -1669,10 +2040,12 @@
       "encoding": "ernie",
       "context_window": 131072,
       "context_display": "128K",
-      "input_price_cny": 3.00,
-      "output_price_cny": 9.00,
+      "input_price_cny": 3.0,
+      "output_price_cny": 9.0,
       "currency": "¥",
-      "categories": ["均衡"],
+      "categories": [
+        "均衡"
+      ],
       "notes": ""
     },
     {
@@ -1684,10 +2057,13 @@
       "encoding": "ernie",
       "context_window": 131072,
       "context_display": "128K",
-      "input_price_cny": 0.00,
-      "output_price_cny": 0.00,
+      "input_price_cny": 0.0,
+      "output_price_cny": 0.0,
       "currency": "¥",
-      "categories": ["免费", "轻量"],
+      "categories": [
+        "免费",
+        "轻量"
+      ],
       "notes": "长期免费开放"
     },
     {
@@ -1700,11 +2076,14 @@
       "encoding": "glm",
       "context_window": 1048576,
       "context_display": "1M",
-      "input_price_cny": 8.00,
-      "output_price_cny": 28.00,
-      "cache_input_price_cny": 2.00,
+      "input_price_cny": 8.0,
+      "output_price_cny": 28.0,
+      "cache_input_price_cny": 2.0,
       "currency": "¥",
-      "categories": ["旗舰", "代码"],
+      "categories": [
+        "旗舰",
+        "代码"
+      ],
       "notes": "缓存命中 ¥2；GLM-5（含 Turbo）2026-10-09 下线"
     },
     {
@@ -1717,11 +2096,15 @@
       "encoding": "glm",
       "context_window": 1048576,
       "context_display": "1M",
-      "input_price_cny": 0.80,
-      "output_price_cny": 2.80,
+      "input_price_cny": 0.8,
+      "output_price_cny": 2.8,
       "cache_input_price_cny": 0.23,
       "currency": "¥",
-      "categories": ["轻量", "多模态", "快速"],
+      "categories": [
+        "轻量",
+        "多模态",
+        "快速"
+      ],
       "supports_images": true,
       "supports_video": true,
       "notes": "GLM-4.7-Flash（200K）、GLM-4.6V-Flash 均免费"
@@ -1736,10 +2119,13 @@
       "encoding": "glm",
       "context_window": 1048576,
       "context_display": "1M",
-      "input_price_cny": 8.00,
-      "output_price_cny": 28.00,
+      "input_price_cny": 8.0,
+      "output_price_cny": 28.0,
       "currency": "¥",
-      "categories": ["旗舰", "代码"],
+      "categories": [
+        "旗舰",
+        "代码"
+      ],
       "notes": "已被 GLM-5.3 取代"
     },
     {
@@ -1755,7 +2141,9 @@
       "input_price_cny": 14.29,
       "output_price_cny": 14.29,
       "currency": "¥",
-      "categories": ["旗舰"],
+      "categories": [
+        "旗舰"
+      ],
       "notes": "已被 GLM-5.2 取代"
     },
     {
@@ -1767,10 +2155,12 @@
       "encoding": "glm",
       "context_window": 131072,
       "context_display": "128K",
-      "input_price_cny": 5.00,
-      "output_price_cny": 5.00,
+      "input_price_cny": 5.0,
+      "output_price_cny": 5.0,
       "currency": "¥",
-      "categories": ["旗舰"],
+      "categories": [
+        "旗舰"
+      ],
       "notes": "原价 ¥50/百万 tokens，2025年4月降价 90%"
     },
     {
@@ -1782,10 +2172,13 @@
       "encoding": "glm",
       "context_window": 131072,
       "context_display": "128K",
-      "input_price_cny": 0.00,
-      "output_price_cny": 0.00,
+      "input_price_cny": 0.0,
+      "output_price_cny": 0.0,
       "currency": "¥",
-      "categories": ["免费", "轻量"],
+      "categories": [
+        "免费",
+        "轻量"
+      ],
       "notes": "完全免费，支持微调"
     },
     {
@@ -1798,10 +2191,12 @@
       "encoding": "glm",
       "context_window": 32000,
       "context_display": "32K",
-      "input_price_cny": 0.20,
-      "output_price_cny": 0.20,
+      "input_price_cny": 0.2,
+      "output_price_cny": 0.2,
       "currency": "¥",
-      "categories": ["OCR"],
+      "categories": [
+        "OCR"
+      ],
       "notes": "专用 OCR（PDF/图片）"
     },
     {
@@ -1814,10 +2209,14 @@
       "encoding": "moonshot",
       "context_window": 1048576,
       "context_display": "1M",
-      "input_price_usd": 3.00,
-      "output_price_usd": 15.00,
+      "input_price_usd": 3.0,
+      "output_price_usd": 15.0,
       "currency": "$",
-      "categories": ["旗舰", "长文本", "推理"],
+      "categories": [
+        "旗舰",
+        "长文本",
+        "推理"
+      ],
       "notes": "reasoning_effort 可选 low/high/max，默认 max；kimi-k2.5、moonshot-v1 全系 2026-08-31 下线"
     },
     {
@@ -1830,10 +2229,13 @@
       "encoding": "moonshot",
       "context_window": 1048576,
       "context_display": "1M",
-      "input_price_cny": 6.50,
-      "output_price_cny": 27.00,
+      "input_price_cny": 6.5,
+      "output_price_cny": 27.0,
       "currency": "¥",
-      "categories": ["预览", "长文本"],
+      "categories": [
+        "预览",
+        "长文本"
+      ],
       "notes": "K2.7 Code/highspeed 为 256K，highspeed 速度 180 tokens/s；K2.6 为 256K"
     },
     {
@@ -1845,10 +2247,12 @@
       "encoding": "moonshot",
       "context_window": 1048576,
       "context_display": "1M",
-      "input_price_cny": 6.50,
-      "output_price_cny": 27.00,
+      "input_price_cny": 6.5,
+      "output_price_cny": 27.0,
       "currency": "¥",
-      "categories": ["代码"],
+      "categories": [
+        "代码"
+      ],
       "notes": "代码特化优化"
     },
     {
@@ -1861,12 +2265,17 @@
       "encoding": "moonshot",
       "context_window": 1048576,
       "context_display": "1M",
-      "input_price_cny": 13.00,
-      "output_price_cny": 68.00,
-      "cache_input_price_cny": 1.30,
+      "input_price_cny": 13.0,
+      "output_price_cny": 68.0,
+      "cache_input_price_cny": 1.3,
       "currency": "¥",
-      "categories": ["旗舰", "开源", "代码", "长文本"],
-      "notes": "缓存命中 ¥1.3；Highspeed 版 ¥26/¥136；Batch 六折；开源权重"
+      "categories": [
+        "旗舰",
+        "开源",
+        "代码",
+        "长文本"
+      ],
+      "notes": "国内 ¥13/¥68（缓存 ¥1.3）；海外挂牌 $2/$10；Highspeed 版 ¥26/¥136；Batch 六折；权重 2026-11-04 开源（收入门槛许可）"
     },
     {
       "id": "moonshot-v1",
@@ -1877,10 +2286,13 @@
       "encoding": "moonshot",
       "context_window": 131072,
       "context_display": "128K",
-      "input_price_cny": 3.00,
-      "output_price_cny": 12.00,
+      "input_price_cny": 3.0,
+      "output_price_cny": 12.0,
       "currency": "¥",
-      "categories": ["旗舰", "长文本"],
+      "categories": [
+        "旗舰",
+        "长文本"
+      ],
       "notes": ""
     },
     {
@@ -1893,10 +2305,13 @@
       "encoding": "minimax",
       "context_window": 197000,
       "context_display": "197K",
-      "input_price_usd": 0.30,
-      "output_price_usd": 1.20,
+      "input_price_usd": 0.3,
+      "output_price_usd": 1.2,
       "currency": "$",
-      "categories": ["旗舰", "多模态"],
+      "categories": [
+        "旗舰",
+        "多模态"
+      ],
       "supports_video": true,
       "notes": "512K+ 长上下文价格：$0.60/$2.40"
     },
@@ -1909,11 +2324,13 @@
       "encoding": "minimax",
       "context_window": 197000,
       "context_display": "197K",
-      "input_price_cny": 2.10,
-      "output_price_cny": 8.40,
+      "input_price_cny": 2.1,
+      "output_price_cny": 8.4,
       "cache_input_price_cny": 0.42,
       "currency": "¥",
-      "categories": ["旗舰"],
+      "categories": [
+        "旗舰"
+      ],
       "notes": "高速版本价格翻倍"
     },
     {
@@ -1926,11 +2343,15 @@
       "encoding": "minimax",
       "context_window": 1000000,
       "context_display": "1M",
-      "input_price_cny": 1.00,
-      "output_price_cny": 4.00,
-      "cache_input_price_cny": 0.10,
+      "input_price_cny": 1.0,
+      "output_price_cny": 4.0,
+      "cache_input_price_cny": 0.1,
       "currency": "¥",
-      "categories": ["快速", "多模态", "长文本"],
+      "categories": [
+        "快速",
+        "多模态",
+        "长文本"
+      ],
       "supports_images": true,
       "notes": "缓存读取 ¥0.1；官方称开源（权重随后开放）"
     },
@@ -1946,7 +2367,9 @@
       "input_price_cny": 0.99,
       "output_price_cny": 0.99,
       "currency": "¥",
-      "categories": ["均衡"],
+      "categories": [
+        "均衡"
+      ],
       "notes": "输入输出同价，极具价格优势"
     },
     {
@@ -1958,10 +2381,12 @@
       "encoding": "sensenova",
       "context_window": 131072,
       "context_display": "128K",
-      "input_price_cny": 4.50,
-      "output_price_cny": 9.00,
+      "input_price_cny": 4.5,
+      "output_price_cny": 9.0,
       "currency": "¥",
-      "categories": ["旗舰"],
+      "categories": [
+        "旗舰"
+      ],
       "notes": "公测中，价格为估算值"
     },
     {
@@ -1973,10 +2398,12 @@
       "encoding": "spark",
       "context_window": 131072,
       "context_display": "128K",
-      "input_price_cny": 5.00,
-      "output_price_cny": 10.00,
+      "input_price_cny": 5.0,
+      "output_price_cny": 10.0,
       "currency": "¥",
-      "categories": ["旗舰"],
+      "categories": [
+        "旗舰"
+      ],
       "notes": ""
     },
     {
@@ -1989,11 +2416,13 @@
       "encoding": "spark",
       "context_window": 131072,
       "context_display": "128K",
-      "input_price_cny": 1.60,
-      "output_price_cny": 6.00,
+      "input_price_cny": 1.6,
+      "output_price_cny": 6.0,
       "cache_input_price_cny": 0.24,
       "currency": "¥",
-      "categories": ["旗舰"],
+      "categories": [
+        "旗舰"
+      ],
       "notes": "缓存限时五折 ¥0.24；上下文窗口以官方文档为准"
     },
     {
@@ -2006,10 +2435,12 @@
       "encoding": "spark",
       "context_window": 1000000,
       "context_display": "1M",
-      "input_price_cny": 0.90,
-      "output_price_cny": 3.60,
+      "input_price_cny": 0.9,
+      "output_price_cny": 3.6,
       "currency": "¥",
-      "categories": ["旗舰"],
+      "categories": [
+        "旗舰"
+      ],
       "notes": "1024 开发者节发布；限时 6 折价（原价 ¥1.5/¥6）；闭源 API"
     },
     {
@@ -2022,10 +2453,13 @@
       "encoding": "qwen",
       "context_window": 262144,
       "context_display": "256K",
-      "input_price_cny": 0.50,
-      "output_price_cny": 1.50,
+      "input_price_cny": 0.5,
+      "output_price_cny": 1.5,
       "currency": "¥",
-      "categories": ["快速", "推理"],
+      "categories": [
+        "快速",
+        "推理"
+      ],
       "notes": "限时价 ¥0.5/¥1.5；Ling 系列开源；已上架千问/百炼平台（编码按 Qwen BPE 近似估算）"
     },
     {
@@ -2038,9 +2472,11 @@
       "context_window": 131072,
       "context_display": "128K",
       "input_price_cny": 1.35,
-      "output_price_cny": 8.10,
+      "output_price_cny": 8.1,
       "currency": "¥",
-      "categories": ["均衡"],
+      "categories": [
+        "均衡"
+      ],
       "notes": ""
     },
     {
@@ -2053,10 +2489,14 @@
       "encoding": "step",
       "context_window": 1000000,
       "context_display": "1M",
-      "input_price_usd": 1.00,
-      "output_price_usd": 2.70,
+      "input_price_usd": 1.0,
+      "output_price_usd": 2.7,
       "currency": "$",
-      "categories": ["旗舰", "预览", "多模态"],
+      "categories": [
+        "旗舰",
+        "预览",
+        "多模态"
+      ],
       "supports_images": true,
       "notes": "2026-10-15 全面开源"
     },
@@ -2070,10 +2510,12 @@
       "encoding": "mistral",
       "context_window": 262000,
       "context_display": "262K",
-      "input_price_usd": 0.50,
-      "output_price_usd": 1.50,
+      "input_price_usd": 0.5,
+      "output_price_usd": 1.5,
       "currency": "$",
-      "categories": ["旗舰"],
+      "categories": [
+        "旗舰"
+      ],
       "notes": "41B-A675B MoE 旗舰"
     },
     {
@@ -2087,9 +2529,13 @@
       "context_window": 128000,
       "context_display": "128K",
       "input_price_usd": 0.15,
-      "output_price_usd": 0.60,
+      "output_price_usd": 0.6,
       "currency": "$",
-      "categories": ["均衡", "多模态", "代码"],
+      "categories": [
+        "均衡",
+        "多模态",
+        "代码"
+      ],
       "notes": "推理+视觉+代码统一"
     },
     {
@@ -2102,11 +2548,15 @@
       "encoding": "mistral",
       "context_window": 1000000,
       "context_display": "1M",
-      "input_price_usd": 0.70,
-      "output_price_usd": 2.10,
+      "input_price_usd": 0.7,
+      "output_price_usd": 2.1,
       "cache_input_price_usd": 0.07,
       "currency": "$",
-      "categories": ["旗舰", "开源", "多模态"],
+      "categories": [
+        "旗舰",
+        "开源",
+        "多模态"
+      ],
       "supports_images": true,
       "notes": "预览期 $1.36/$4.18，2026-10-29 开放权重起降至 $0.70/$2.10；缓存读 $0.07"
     },
@@ -2121,9 +2571,13 @@
       "context_window": 1000000,
       "context_display": "1M",
       "input_price_usd": 0.25,
-      "output_price_usd": 0.80,
+      "output_price_usd": 0.8,
       "currency": "$",
-      "categories": ["旗舰", "多模态", "开源"],
+      "categories": [
+        "旗舰",
+        "多模态",
+        "开源"
+      ],
       "notes": "400B/17B-A，128E 多模态开源；价格取区间中点"
     },
     {
@@ -2136,10 +2590,14 @@
       "encoding": "llama3",
       "context_window": 131072,
       "context_display": "128K",
-      "input_price_usd": 0.00,
-      "output_price_usd": 0.00,
+      "input_price_usd": 0.0,
+      "output_price_usd": 0.0,
       "currency": "$",
-      "categories": ["开源", "多模态", "Agent"],
+      "categories": [
+        "开源",
+        "多模态",
+        "Agent"
+      ],
       "supports_images": true,
       "notes": "开源权重；附 DFlash 投机解码"
     },
@@ -2157,34 +2615,703 @@
       "output_price_usd": 4.25,
       "cache_input_price_usd": 0.15,
       "currency": "$",
-      "categories": ["开源", "多模态", "Agent"],
+      "categories": [
+        "开源",
+        "多模态",
+        "Agent"
+      ],
       "supports_images": true,
       "notes": "开放权重（Muse Model License）；托管 API 参考价（Together AI），缓存 $0.15"
+    },
+    {
+      "id": "gpt-6.2-astra",
+      "vendor": "OpenAI",
+      "provider": "OpenAI",
+      "name": "GPT-6.2 Astra",
+      "description": "GPT-6 世代 2026-11 旗舰迭代，推理与 Agent 能力提升，输出价与 Claude Fable 5.2 并列 $40 档",
+      "release_date": "2026-11-17",
+      "encoding": "o200k_base",
+      "context_window": 1050000,
+      "context_display": "1.05M",
+      "input_price_usd": 8.0,
+      "output_price_usd": 40.0,
+      "currency": "$",
+      "categories": [
+        "旗舰",
+        "推理",
+        "Agent",
+        "多模态"
+      ],
+      "supports_images": true,
+      "supports_tool_use": true,
+      "notes": "促销价 $8/$40 至 2026-12-31；缓存 $0.40（输入的 1/20）；推理最低档为 low（拒绝 none）；>272K 提示整次 2x 输入/1.5x 输出",
+      "cache_input_price_usd": 0.4
+    },
+    {
+      "id": "gpt-6.2-sol",
+      "vendor": "OpenAI",
+      "provider": "OpenAI",
+      "name": "GPT-6.2 Sol",
+      "description": "Agent 编码主力档，同价替换 GPT-6.1 Sol，并改变 Responses API 在编辑前缀上传递 reasoning 的方式",
+      "release_date": "2026-11",
+      "encoding": "o200k_base",
+      "context_window": 1050000,
+      "context_display": "1.05M",
+      "input_price_usd": 2.0,
+      "output_price_usd": 10.0,
+      "currency": "$",
+      "categories": [
+        "代码",
+        "Agent",
+        "均衡",
+        "多模态"
+      ],
+      "supports_images": true,
+      "supports_tool_use": true,
+      "notes": "缓存 $0.10；effort none 被拒绝；替换既有编码循环前需重跑基线",
+      "cache_input_price_usd": 0.1
+    },
+    {
+      "id": "gpt-6-cyber",
+      "vendor": "OpenAI",
+      "provider": "OpenAI",
+      "name": "GPT-6 Cyber",
+      "description": "网络安全专用旗舰（Daybreak Red 分级访问）",
+      "release_date": "2026-11-05",
+      "encoding": "o200k_base",
+      "context_window": 0,
+      "context_display": "未公布（短上下文档）",
+      "input_price_usd": 20.0,
+      "output_price_usd": 100.0,
+      "currency": "$",
+      "categories": [
+        "安全",
+        "旗舰"
+      ],
+      "supports_images": true,
+      "supports_tool_use": true,
+      "notes": "定价页已公开（$20/$2/$100 短上下文档），访问需 Daybreak Red 资质",
+      "cache_input_price_usd": 2.0
+    },
+    {
+      "id": "gpt-daybreak-blue-6-sol",
+      "vendor": "OpenAI",
+      "provider": "Amazon Bedrock",
+      "name": "GPT Daybreak Blue 6 Sol",
+      "description": "Bedrock / Bedrock Mantle 渠道的 GPT-6 Sol 变体",
+      "release_date": "2026-12-01",
+      "encoding": "o200k_base",
+      "context_window": 922000,
+      "context_display": "922K",
+      "input_price_usd": 2.2,
+      "output_price_usd": 11.0,
+      "currency": "$",
+      "categories": [
+        "代码",
+        "Agent"
+      ],
+      "supports_images": true,
+      "supports_tool_use": true,
+      "notes": "Amazon Bedrock 2026-12-01 上架价，与 OpenAI 一手价 $2/$10 不同步"
+    },
+    {
+      "id": "gpt-daybreak-blue-6-luna",
+      "vendor": "OpenAI",
+      "provider": "Amazon Bedrock",
+      "name": "GPT Daybreak Blue 6 Luna",
+      "description": "Bedrock 渠道的 GPT-6 Luna 变体",
+      "release_date": "2026-12-01",
+      "encoding": "o200k_base",
+      "context_window": 922000,
+      "context_display": "922K",
+      "input_price_usd": 0.11,
+      "output_price_usd": 0.55,
+      "currency": "$",
+      "categories": [
+        "轻量",
+        "高吞吐"
+      ],
+      "supports_images": true,
+      "supports_tool_use": true,
+      "notes": "Bedrock 2026-12-01 上架价；超 100K 输入时整次按高费率计费"
+    },
+    {
+      "id": "claude-fable-5-2",
+      "vendor": "Anthropic",
+      "provider": "Anthropic",
+      "name": "Claude Fable 5.2",
+      "description": "2026-11-09 旗舰迭代，比 Fable 5.1 快约 30%，输入输出各降 20%",
+      "release_date": "2026-11-09",
+      "encoding": "claude",
+      "context_window": 1000000,
+      "context_display": "1M",
+      "input_price_usd": 8.0,
+      "output_price_usd": 40.0,
+      "currency": "$",
+      "categories": [
+        "旗舰",
+        "推理",
+        "Agent"
+      ],
+      "supports_images": true,
+      "supports_tool_use": true,
+      "notes": "缓存读 $0.20（0.025x）；5m 缓存写 $10、1h 写 $16；自适应思考常开且默认 high，无法关闭；Batch 五折",
+      "cache_input_price_usd": 0.2
+    },
+    {
+      "id": "claude-mythos-5-2",
+      "vendor": "Anthropic",
+      "provider": "Anthropic",
+      "name": "Claude Mythos 5.2",
+      "description": "网络安全与高危场景旗舰，仅对通过 Anthropic 验证计划的组织开放",
+      "release_date": "2026-11",
+      "encoding": "claude",
+      "context_window": 1000000,
+      "context_display": "1M",
+      "input_price_usd": 8.0,
+      "output_price_usd": 40.0,
+      "currency": "$",
+      "categories": [
+        "旗舰",
+        "安全",
+        "推理"
+      ],
+      "supports_images": true,
+      "supports_tool_use": true,
+      "notes": "缓存读 $0.20；需 Cyber Verification Program 等验证资质；定价与 Fable 5.2 一致",
+      "cache_input_price_usd": 0.2
+    },
+    {
+      "id": "gemini-4-carbon",
+      "vendor": "Google",
+      "provider": "Google",
+      "name": "Gemini 4 Carbon",
+      "description": "Gemini 4 四档中的 Agentic 编码/网络安全档，2026-11-10 GA",
+      "release_date": "2026-11-10",
+      "encoding": "sentencepiece",
+      "context_window": 1048576,
+      "context_display": "1M（共享）",
+      "input_price_usd": 4.0,
+      "output_price_usd": 20.0,
+      "currency": "$",
+      "categories": [
+        "旗舰",
+        "代码",
+        "安全"
+      ],
+      "supports_images": true,
+      "supports_tool_use": true,
+      "notes": "介绍价 $2/$10 于 2026-11-30 结束，12-01 起 $4/$20；思考档 LOW/MEDIUM/HIGH（默认 MEDIUM）；无阶梯加价",
+      "cache_input_price_usd": 0.2
+    },
+    {
+      "id": "gemini-4-neon",
+      "vendor": "Google",
+      "provider": "Google",
+      "name": "Gemini 4 Neon",
+      "description": "Gemini 4 编码主力档，支持 XHIGH 思考档位",
+      "release_date": "2026",
+      "encoding": "sentencepiece",
+      "context_window": 1048576,
+      "context_display": "1M（共享）",
+      "input_price_usd": 3.0,
+      "output_price_usd": 15.0,
+      "currency": "$",
+      "categories": [
+        "代码",
+        "多模态"
+      ],
+      "supports_images": true,
+      "supports_tool_use": true,
+      "notes": "缓存 $0.15；Priority 档 $5.40/$27；从未参与介绍价",
+      "cache_input_price_usd": 0.15
+    },
+    {
+      "id": "gemini-4-hydrogen",
+      "vendor": "Google",
+      "provider": "Google",
+      "name": "Gemini 4 Hydrogen",
+      "description": "Gemini 4 最轻量档，也是四档中唯一保留免费 API 层的模型",
+      "release_date": "2026",
+      "encoding": "sentencepiece",
+      "context_window": 1048576,
+      "context_display": "1M（共享）",
+      "input_price_usd": 1.5,
+      "output_price_usd": 7.5,
+      "currency": "$",
+      "categories": [
+        "轻量",
+        "多模态"
+      ],
+      "supports_images": true,
+      "supports_tool_use": true,
+      "notes": "提供免费层；缓存 $0.075；支持 XHIGH 思考档位",
+      "cache_input_price_usd": 0.075
+    },
+    {
+      "id": "gemini-4-live",
+      "vendor": "Google",
+      "provider": "Google",
+      "name": "Gemini 4 Live",
+      "description": "Gemini 4 实时音频会话模型（Live API），2026-12-02 上线",
+      "release_date": "2026-12-02",
+      "encoding": "sentencepiece",
+      "context_window": 128000,
+      "context_display": "128K",
+      "input_price_usd": 0.75,
+      "output_price_usd": 4.5,
+      "currency": "$",
+      "categories": [
+        "实时语音",
+        "多模态"
+      ],
+      "supports_images": true,
+      "supports_tool_use": true,
+      "notes": "文本 $0.75 输入 / $4.50 输出；音频输入 $3.00、音视频输入 $1.00；音频输出 $12.00；属音频会话计价"
+    },
+    {
+      "id": "muse-ember-1-1",
+      "vendor": "Meta",
+      "provider": "Meta",
+      "name": "Muse Ember 1.1",
+      "description": "Meta 2026-12-08 更新的 Agent/多模态模型，降价 30% 并取消长上下文附加费",
+      "release_date": "2026-12-08",
+      "encoding": "llama3",
+      "context_window": 1050000,
+      "context_display": "1.05M",
+      "input_price_usd": 0.07,
+      "output_price_usd": 0.35,
+      "currency": "$",
+      "categories": [
+        "Agent",
+        "多模态",
+        "低成本"
+      ],
+      "supports_images": true,
+      "supports_tool_use": true,
+      "notes": "2026-12-15 前免费；之后 $0.07/$0.35、缓存 $0.002；1.0 版为 ≤200K $0.10/$0.50、>200K $0.30/$1.50",
+      "cache_input_price_usd": 0.002
+    },
+    {
+      "id": "amazon-ergo-1.0",
+      "vendor": "Amazon",
+      "provider": "Amazon Bedrock",
+      "name": "Amazon Ergo 1.0",
+      "description": "Amazon 2026-12-01 发布的开放权重 Agentic 推理模型，主打软件工程与低任务成本",
+      "release_date": "2026-12-01",
+      "encoding": "amazon",
+      "context_window": 1000000,
+      "context_display": "1M",
+      "input_price_usd": 1.0,
+      "output_price_usd": 3.0,
+      "currency": "$",
+      "categories": [
+        "开源",
+        "Agent",
+        "代码"
+      ],
+      "supports_images": true,
+      "supports_tool_use": true,
+      "notes": "Bedrock 价 $1/$3、缓存 $0.03；最大输出 128K；Turbo 模式（限量预览）2,200 输出 tokens/s；权重可自托管",
+      "cache_input_price_usd": 0.03
+    },
+    {
+      "id": "perplexity-sonar",
+      "vendor": "Perplexity",
+      "provider": "Perplexity",
+      "name": "Perplexity Sonar",
+      "description": "Perplexity Agent API 的实时联网检索模型，取代已停用的 Chat Completions 请求费模式",
+      "release_date": "2026",
+      "encoding": "llama3",
+      "context_window": 128000,
+      "context_display": "128K",
+      "input_price_usd": 0.25,
+      "output_price_usd": 2.5,
+      "currency": "$",
+      "categories": [
+        "联网检索",
+        "Agent"
+      ],
+      "supports_images": true,
+      "supports_tool_use": true,
+      "notes": "另加 $0.0025/次 Web 搜索（$2.5/千次）与 $0.0005/URL 抓取；Sonar Pro/Reasoning Pro 的 Chat Completions 已于 2026-09-27 停用"
+    },
+    {
+      "id": "qwen4-max",
+      "vendor": "阿里云",
+      "provider": "阿里云",
+      "name": "通义千问 Qwen4-Max",
+      "description": "Qwen4 世代闭源旗舰，原生文/图/视频输入，2026-11-18 发布",
+      "release_date": "2026-11-18",
+      "encoding": "qwen",
+      "context_window": 1048576,
+      "context_display": "1M",
+      "input_price_cny": 10.0,
+      "output_price_cny": 30.0,
+      "currency": "¥",
+      "categories": [
+        "旗舰",
+        "多模态",
+        "长文本"
+      ],
+      "supports_images": true,
+      "supports_tool_use": true,
+      "notes": "缓存 ¥0.5；Batch 五折；Preview 版按 ¥39/月计费",
+      "cache_input_price_cny": 0.5
+    },
+    {
+      "id": "qwen4-35b-a3b",
+      "vendor": "阿里云",
+      "provider": "阿里云",
+      "name": "Qwen4-35B-A3B",
+      "description": "Qwen4 世代首个开源权重模型（Apache 2.0），35B 总参 / 约 3B 激活，1M 上下文",
+      "release_date": "2026-12-04",
+      "encoding": "qwen",
+      "context_window": 1048576,
+      "context_display": "1M",
+      "input_price_usd": 0.06,
+      "output_price_usd": 0.36,
+      "currency": "$",
+      "categories": [
+        "开源",
+        "多模态",
+        "低成本"
+      ],
+      "supports_images": true,
+      "supports_tool_use": true,
+      "notes": "QwenCloud 国际价 $0.06/$0.36（部分渠道输出 $0.48）；缓存 $0.003；Batch 五折；权重可下载",
+      "cache_input_price_usd": 0.003
+    },
+    {
+      "id": "qwen3.8-flash",
+      "vendor": "阿里云",
+      "provider": "阿里云",
+      "name": "通义千问 Qwen3.8-Flash",
+      "description": "Qwen3.8 多模态高速档，兼容 OpenAI/Anthropic 协议",
+      "release_date": "2026-08-26",
+      "encoding": "qwen",
+      "context_window": 1048576,
+      "context_display": "1M",
+      "input_price_cny": 0.8,
+      "output_price_cny": 2.7,
+      "currency": "¥",
+      "categories": [
+        "轻量",
+        "多模态",
+        "低成本"
+      ],
+      "supports_images": true,
+      "supports_tool_use": true,
+      "notes": "缓存 ¥0.10；本次补齐官方定价",
+      "cache_input_price_cny": 0.1
+    },
+    {
+      "id": "qwen3.8-27b",
+      "vendor": "阿里云",
+      "provider": "阿里云",
+      "name": "Qwen3.8-27B",
+      "description": "Qwen3.8 开源 27B 型号，支持文/图/视频输入",
+      "release_date": "2026",
+      "encoding": "qwen",
+      "context_window": 1048576,
+      "context_display": "1M",
+      "input_price_cny": 3.0,
+      "output_price_cny": 12.0,
+      "currency": "¥",
+      "categories": [
+        "开源",
+        "多模态"
+      ],
+      "supports_images": true,
+      "supports_tool_use": true,
+      "notes": "缓存 ¥0.60；Apache 2.0 权重",
+      "cache_input_price_cny": 0.6
+    },
+    {
+      "id": "minimax-m4",
+      "vendor": "MiniMax",
+      "provider": "MiniMax",
+      "name": "MiniMax M4",
+      "description": "MiniMax 2026-12-03 旗舰，2.74 万亿总参 / 660 亿激活，原生多模态，1M 上下文",
+      "release_date": "2026-12-03",
+      "encoding": "minimax",
+      "context_window": 1048576,
+      "context_display": "1M",
+      "input_price_cny": 5.0,
+      "output_price_cny": 20.0,
+      "currency": "¥",
+      "categories": [
+        "旗舰",
+        "多模态",
+        "长文本"
+      ],
+      "supports_images": true,
+      "supports_tool_use": true,
+      "notes": "缓存 ¥0.30；海外挂牌 $0.80/$3.10；权重待安全评测后开放；同日上线 M Plan 与 MiniMax Code",
+      "cache_input_price_cny": 0.3
+    },
+    {
+      "id": "hunyuan-hy4",
+      "vendor": "腾讯",
+      "provider": "腾讯",
+      "name": "腾讯混元 Hy4",
+      "description": "腾讯 2026-11-04 正式版旗舰（770B MoE，视觉与计算机使用），API 专属",
+      "release_date": "2026-11-04",
+      "encoding": "hunyuan",
+      "context_window": 1048576,
+      "context_display": "1M",
+      "input_price_cny": 6.0,
+      "output_price_cny": 18.0,
+      "currency": "¥",
+      "categories": [
+        "旗舰",
+        "推理",
+        "Agent"
+      ],
+      "supports_images": true,
+      "supports_tool_use": true,
+      "notes": "缓存命中 ¥0.30；2026-12-31 23:59 前按目录价五折；权重与系统卡尚未发布",
+      "cache_input_price_cny": 0.3
+    },
+    {
+      "id": "hunyuan-hy4-flash",
+      "vendor": "腾讯",
+      "provider": "腾讯",
+      "name": "腾讯混元 Hy4 flash",
+      "description": "Hy4 世代轻量高速档，为 Hy 系列最高性价比档位",
+      "release_date": "2026-11",
+      "encoding": "hunyuan",
+      "context_window": 0,
+      "context_display": "未公布",
+      "input_price_cny": 0.5,
+      "output_price_cny": 2.0,
+      "currency": "¥",
+      "categories": [
+        "轻量",
+        "低成本"
+      ],
+      "supports_images": true,
+      "supports_tool_use": true,
+      "notes": "缓存命中 ¥0.02；发布起至 2026-11-30 五折；上下文窗口官方未单列",
+      "cache_input_price_cny": 0.02
+    },
+    {
+      "id": "glm-5.4",
+      "vendor": "智谱 AI",
+      "provider": "智谱 AI",
+      "name": "GLM-5.4",
+      "description": "智谱 2026-12-02 旗舰，首个原生视觉能力与 Loop Transformer 架构",
+      "release_date": "2026-12-02",
+      "encoding": "glm",
+      "context_window": 1050000,
+      "context_display": "1.05M",
+      "input_price_cny": 8.0,
+      "output_price_cny": 28.0,
+      "currency": "¥",
+      "categories": [
+        "旗舰",
+        "多模态",
+        "代码"
+      ],
+      "supports_images": true,
+      "supports_tool_use": true,
+      "notes": "缓存 ¥2；海外托管价 $1.20/$4.00；价格与 GLM-5.3 持平",
+      "cache_input_price_cny": 2.0
+    },
+    {
+      "id": "glm-5.3-instant",
+      "vendor": "智谱 AI",
+      "provider": "智谱 AI",
+      "name": "GLM-5.3 Instant",
+      "description": "GLM-5.3 低延迟版本（第三方托管价）",
+      "release_date": "2026-12-04",
+      "encoding": "glm",
+      "context_window": 1048576,
+      "context_display": "1M",
+      "input_price_usd": 1.4,
+      "output_price_usd": 4.4,
+      "currency": "$",
+      "categories": [
+        "低延迟",
+        "对话"
+      ],
+      "supports_images": true,
+      "supports_tool_use": true,
+      "notes": "仅取得第三方托管（Lyceum）挂牌价；国内开放平台未见同价目"
+    },
+    {
+      "id": "glm-5.3-flash-instant",
+      "vendor": "智谱 AI",
+      "provider": "智谱 AI",
+      "name": "GLM-5.3 Flash Instant",
+      "description": "GLM-5.3 极速低价版本（第三方托管价）",
+      "release_date": "2026-12-04",
+      "encoding": "glm",
+      "context_window": 1048576,
+      "context_display": "1M",
+      "input_price_usd": 0.2,
+      "output_price_usd": 0.5,
+      "currency": "$",
+      "categories": [
+        "轻量",
+        "低成本"
+      ],
+      "supports_images": true,
+      "supports_tool_use": true,
+      "notes": "第三方托管（Lyceum）价；1M 上下文下最低价档之一"
+    },
+    {
+      "id": "glm-4.7-flashx",
+      "vendor": "智谱 AI",
+      "provider": "智谱 AI",
+      "name": "GLM-4.7-FlashX",
+      "description": "智谱低成本抽取/审核档，全站最低输入单价之一",
+      "release_date": "2026",
+      "encoding": "glm",
+      "context_window": 204800,
+      "context_display": "200K",
+      "input_price_usd": 0.07,
+      "output_price_usd": 0.4,
+      "currency": "$",
+      "categories": [
+        "低成本",
+        "抽取"
+      ],
+      "supports_images": true,
+      "supports_tool_use": true,
+      "notes": "Z.ai 模型指南将窗口标为 200K（非 1M）；无促销与时段限制"
+    },
+    {
+      "id": "step-5",
+      "vendor": "阶跃星辰",
+      "provider": "阶跃星辰",
+      "name": "阶跃星辰 Step 5",
+      "description": "阶跃 2026-12-01 转正的旗舰，文/图/视频输入，面向 Agentic Work",
+      "release_date": "2026-12-01",
+      "encoding": "step",
+      "context_window": 1048576,
+      "context_display": "1M",
+      "input_price_cny": 7.0,
+      "output_price_cny": 20.0,
+      "currency": "¥",
+      "categories": [
+        "旗舰",
+        "多模态",
+        "Agent"
+      ],
+      "supports_images": true,
+      "supports_tool_use": true,
+      "notes": "缓存命中 ¥0.70；最大输出 64K；Step-5-Preview 同价",
+      "cache_input_price_cny": 0.7
+    },
+    {
+      "id": "ernie-5.5-flash-preview",
+      "vendor": "百度",
+      "provider": "百度",
+      "name": "ERNIE 5.5 Flash Preview",
+      "description": "百度 2026-12 预览版轻量档，官方 API 牌价每日核对",
+      "release_date": "2026-12",
+      "encoding": "ernie",
+      "context_window": 32768,
+      "context_display": "32K",
+      "input_price_cny": 1.87,
+      "output_price_cny": 7.55,
+      "currency": "¥",
+      "categories": [
+        "轻量",
+        "预览"
+      ],
+      "supports_images": true,
+      "supports_tool_use": true,
+      "notes": "牌价 ¥1.87/¥7.55，缓存 ¥0.19；正式版定价待发布",
+      "cache_input_price_cny": 0.19
     }
   ],
-
   "encoding_ratio_reference": {
     "_description": "分词效率参考：每 1 个 Token 约等于多少字符（经验估算值）",
     "ratios": {
-      "cl100k_base": { "en": 4.0, "zh": 1.6, "desc": "GPT-3.5/4 标准编码" },
-      "o200k_base": { "en": 4.0, "zh": 1.5, "desc": "GPT-4o/5.x 最新编码，词汇量翻倍" },
-      "p50k_base": { "en": 3.6, "zh": 1.8, "desc": "GPT-3 Davinci/Codex" },
-      "r50k_base": { "en": 3.3, "zh": 2.2, "desc": "GPT-3 早期模型" },
-      "SentencePiece": { "en": 4.5, "zh": 1.4, "desc": "Google Gemini 系列，多语言效率最高" },
-      "claude": { "en": 4.2, "zh": 1.5, "desc": "Anthropic Claude 系列" },
-      "llama3": { "en": 3.8, "zh": 1.7, "desc": "Meta Llama 3 系列" },
-      "mistral": { "en": 3.8, "zh": 1.7, "desc": "Mistral AI 系列" },
-      "qwen": { "en": 4.0, "zh": 1.5, "desc": "阿里云通义千问系列，中文优化" },
-      "doubao": { "en": 3.8, "zh": 1.5, "desc": "字节跳动豆包/Seed 系列" },
-      "deepseek": { "en": 4.0, "zh": 1.6, "desc": "深度求索系列" },
-      "ernie": { "en": 3.8, "zh": 1.5, "desc": "百度文心一言系列" },
-      "glm": { "en": 3.8, "zh": 1.5, "desc": "智谱 AI GLM 系列" },
-      "moonshot": { "en": 4.0, "zh": 1.6, "desc": "月之暗面 Kimi 系列" },
-      "hunyuan": { "en": 4.0, "zh": 1.6, "desc": "腾讯混元系列" },
-      "minimax": { "en": 4.0, "zh": 1.6, "desc": "MiniMax 系列" }
+      "cl100k_base": {
+        "en": 4.0,
+        "zh": 1.6,
+        "desc": "GPT-3.5/4 标准编码"
+      },
+      "o200k_base": {
+        "en": 4.0,
+        "zh": 1.5,
+        "desc": "GPT-4o/5.x 最新编码，词汇量翻倍"
+      },
+      "p50k_base": {
+        "en": 3.6,
+        "zh": 1.8,
+        "desc": "GPT-3 Davinci/Codex"
+      },
+      "r50k_base": {
+        "en": 3.3,
+        "zh": 2.2,
+        "desc": "GPT-3 早期模型"
+      },
+      "SentencePiece": {
+        "en": 4.5,
+        "zh": 1.4,
+        "desc": "Google Gemini 系列，多语言效率最高"
+      },
+      "claude": {
+        "en": 4.2,
+        "zh": 1.5,
+        "desc": "Anthropic Claude 系列"
+      },
+      "llama3": {
+        "en": 3.8,
+        "zh": 1.7,
+        "desc": "Meta Llama 3 系列"
+      },
+      "mistral": {
+        "en": 3.8,
+        "zh": 1.7,
+        "desc": "Mistral AI 系列"
+      },
+      "qwen": {
+        "en": 4.0,
+        "zh": 1.5,
+        "desc": "阿里云通义千问系列，中文优化"
+      },
+      "doubao": {
+        "en": 3.8,
+        "zh": 1.5,
+        "desc": "字节跳动豆包/Seed 系列"
+      },
+      "deepseek": {
+        "en": 4.0,
+        "zh": 1.6,
+        "desc": "深度求索系列"
+      },
+      "ernie": {
+        "en": 3.8,
+        "zh": 1.5,
+        "desc": "百度文心一言系列"
+      },
+      "glm": {
+        "en": 3.8,
+        "zh": 1.5,
+        "desc": "智谱 AI GLM 系列"
+      },
+      "moonshot": {
+        "en": 4.0,
+        "zh": 1.6,
+        "desc": "月之暗面 Kimi 系列"
+      },
+      "hunyuan": {
+        "en": 4.0,
+        "zh": 1.6,
+        "desc": "腾讯混元系列"
+      },
+      "minimax": {
+        "en": 4.0,
+        "zh": 1.6,
+        "desc": "MiniMax 系列"
+      }
     }
   },
-
   "pricing_notes": [
     "价格单位：国际模型为美元（$/百万 tokens），国内模型为人民币（¥/百万 tokens）",
     "计费方式：输入 Token 和输出 Token 分开计费，输出通常为输入的 2-5 倍",
